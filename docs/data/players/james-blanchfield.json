@@ -1,7 +1,7 @@
 {
   "player": "James Blanchfield",
   "slug": "james-blanchfield",
-  "elo": 1488.12,
+  "elo": 1487.98,
   "matches_count": 5,
   "wins": 2,
   "losses": 3,
@@ -9,7 +9,7 @@
   "matches": [
     {
       "week": "26-7-12_RCQ",
-      "week_index": 25,
+      "week_index": 22,
       "round": 1,
       "opponent": "Neal Jiwnani",
       "result": "L",
@@ -21,7 +21,7 @@
     },
     {
       "week": "26-7-12_RCQ",
-      "week_index": 25,
+      "week_index": 22,
       "round": 2,
       "opponent": "Aaron Wiswall",
       "result": "W",
@@ -33,37 +33,37 @@
     },
     {
       "week": "26-7-12_RCQ",
-      "week_index": 25,
+      "week_index": 22,
       "round": 3,
       "opponent": "Anthony Wilkinson",
       "result": "L",
       "score": 0.0,
       "elo_before": 1501.038,
-      "elo_after": 1484.5737,
-      "opp_elo": 1547.6837,
+      "elo_after": 1484.4385,
+      "opp_elo": 1545.1687,
       "is_bye": false
     },
     {
       "week": "26-7-12_RCQ",
-      "week_index": 25,
+      "week_index": 22,
       "round": 4,
       "opponent": "Dani Masom",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1484.5737,
-      "elo_after": 1507.5288,
-      "opp_elo": 1557.9694,
+      "elo_before": 1484.4385,
+      "elo_after": 1507.3786,
+      "opp_elo": 1557.5483,
       "is_bye": false
     },
     {
       "week": "26-7-12_RCQ",
-      "week_index": 25,
+      "week_index": 22,
       "round": 5,
       "opponent": "Beau Berger",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1507.5288,
-      "elo_after": 1488.1171,
+      "elo_before": 1507.3786,
+      "elo_after": 1487.9751,
       "opp_elo": 1500.0,
       "is_bye": false
     }
