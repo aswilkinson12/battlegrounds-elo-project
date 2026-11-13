@@ -1,7 +1,7 @@
 [
   {
     "player": "Kenton Najdzien",
-    "elo": 1745.22,
+    "elo": 1746.14,
     "matches": 80,
     "wins": 52,
     "losses": 23,
@@ -9,7 +9,7 @@
   },
   {
     "player": "Milo Brown",
-    "elo": 1729.43,
+    "elo": 1729.85,
     "matches": 90,
     "wins": 57,
     "losses": 22,
@@ -17,23 +17,23 @@
   },
   {
     "player": "Logan Hesch",
-    "elo": 1718.78,
-    "matches": 85,
-    "wins": 49,
-    "losses": 30,
+    "elo": 1720.31,
+    "matches": 90,
+    "wins": 52,
+    "losses": 32,
     "draws": 6
   },
   {
     "player": "David Van Hise",
-    "elo": 1687.59,
-    "matches": 52,
-    "wins": 35,
-    "losses": 15,
+    "elo": 1690.32,
+    "matches": 57,
+    "wins": 38,
+    "losses": 17,
     "draws": 2
   },
   {
     "player": "Autumn Rossa",
-    "elo": 1661.2,
+    "elo": 1662.27,
     "matches": 43,
     "wins": 26,
     "losses": 14,
@@ -41,7 +41,7 @@
   },
   {
     "player": "Amy Altman",
-    "elo": 1646.93,
+    "elo": 1648.74,
     "matches": 94,
     "wins": 56,
     "losses": 29,
@@ -49,31 +49,31 @@
   },
   {
     "player": "Kevin Thanakit",
-    "elo": 1622.11,
+    "elo": 1620.18,
     "matches": 10,
     "wins": 8,
     "losses": 2,
     "draws": 0
   },
   {
+    "player": "Stan Kornacki",
+    "elo": 1619.74,
+    "matches": 101,
+    "wins": 58,
+    "losses": 38,
+    "draws": 5
+  },
+  {
     "player": "Becca Blackwood",
-    "elo": 1619.27,
+    "elo": 1619.66,
     "matches": 81,
     "wins": 45,
     "losses": 30,
     "draws": 6
   },
   {
-    "player": "Stan Kornacki",
-    "elo": 1618.31,
-    "matches": 96,
-    "wins": 54,
-    "losses": 37,
-    "draws": 5
-  },
-  {
     "player": "Nathan Choi",
-    "elo": 1615.2,
+    "elo": 1615.99,
     "matches": 125,
     "wins": 79,
     "losses": 40,

@@ -1,0 +1,17 @@
+Round 1
+
+Table  Player                       Opponent                     Points  
+-------------------------------------------------------------------------------
+1      Devon O’Donnell              Tom Kessler                  0-3     
+2      Stan Kornacki                Terry Eleftherakis           3-0     
+3      Willow Petrella              Gina Millott                 0-3     
+4      Nathan Cormier               Logan Hesch                  0-3     
+5      Hex Dowd                     cory wright                  3-0     
+6      Joseph Chung                 Daniel Hernandez             3-0     
+7      Stella Burfeind              Chris Hirt                   0-3     
+8      Kevin Cocci                  Amber Cronin                 3-0     
+9      David Van Hise               phillip iwanow               3-0     
+10     Anthony Wilkinson            Raul Bottrell-Rogers         3-0     
+11     Dani Masom                   Josh Kibbe                   1-1     
+12     Mike Adams                   Jonathon Torchia             0-3     
+
