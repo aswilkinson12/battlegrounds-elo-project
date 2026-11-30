@@ -1,7 +1,7 @@
 {
   "player": "Simon Kavanagh",
   "slug": "simon-kavanagh",
-  "elo": 1484.6,
+  "elo": 1483.93,
   "matches_count": 5,
   "wins": 2,
   "losses": 3,
@@ -9,7 +9,7 @@
   "matches": [
     {
       "week": "26-5-22",
-      "week_index": 14,
+      "week_index": 19,
       "round": 1,
       "opponent": "Shaun OBrien",
       "result": "W",
@@ -21,50 +21,50 @@
     },
     {
       "week": "26-5-22",
-      "week_index": 14,
+      "week_index": 19,
       "round": 2,
       "opponent": "Bradley Skubic",
       "result": "L",
       "score": 0.0,
       "elo_before": 1519.0,
-      "elo_after": 1504.7839,
-      "opp_elo": 1608.4004,
+      "elo_after": 1504.3406,
+      "opp_elo": 1599.7988,
       "is_bye": false
     },
     {
       "week": "26-5-22",
-      "week_index": 14,
+      "week_index": 19,
       "round": 3,
       "opponent": "Autumn Rossa",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1504.7839,
-      "elo_after": 1525.09,
-      "opp_elo": 1528.7053,
+      "elo_before": 1504.3406,
+      "elo_after": 1524.6318,
+      "opp_elo": 1527.9869,
       "is_bye": false
     },
     {
       "week": "26-5-22",
-      "week_index": 14,
+      "week_index": 19,
       "round": 4,
       "opponent": "Tom Kessler",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1525.09,
-      "elo_after": 1504.7203,
+      "elo_before": 1524.6318,
+      "elo_after": 1504.287,
       "opp_elo": 1500.0,
       "is_bye": false
     },
     {
       "week": "26-5-22",
-      "week_index": 14,
+      "week_index": 19,
       "round": 5,
       "opponent": "Dani Masom",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1504.7203,
-      "elo_after": 1484.5953,
-      "opp_elo": 1484.1244,
+      "elo_before": 1504.287,
+      "elo_after": 1483.9296,
+      "opp_elo": 1479.4225,
       "is_bye": false
     }
   ]

@@ -1,7 +1,7 @@
 {
   "player": "Ethan Ford",
   "slug": "ethan-ford",
-  "elo": 1555.34,
+  "elo": 1555.44,
   "matches_count": 5,
   "wins": 4,
   "losses": 1,
@@ -9,7 +9,7 @@
   "matches": [
     {
       "week": "26-4-10",
-      "week_index": 9,
+      "week_index": 14,
       "round": 1,
       "opponent": "Adam Silvia",
       "result": "W",
@@ -21,50 +21,50 @@
     },
     {
       "week": "26-4-10",
-      "week_index": 9,
+      "week_index": 14,
       "round": 2,
       "opponent": "Logan Hesch",
       "result": "W",
       "score": 1.0,
       "elo_before": 1519.0,
-      "elo_after": 1543.0786,
-      "opp_elo": 1614.1796,
+      "elo_after": 1544.0254,
+      "opp_elo": 1633.1146,
       "is_bye": false
     },
     {
       "week": "26-4-10",
-      "week_index": 9,
+      "week_index": 14,
       "round": 3,
       "opponent": "Devon O’Donnell",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1543.0786,
-      "elo_after": 1521.7348,
+      "elo_before": 1544.0254,
+      "elo_after": 1522.6306,
       "opp_elo": 1500.0,
       "is_bye": false
     },
     {
       "week": "26-4-10",
-      "week_index": 9,
+      "week_index": 14,
       "round": 4,
       "opponent": "Gina Millott",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1521.7348,
-      "elo_after": 1538.5118,
-      "opp_elo": 1480.8981,
+      "elo_before": 1522.6306,
+      "elo_after": 1539.0555,
+      "opp_elo": 1475.2506,
       "is_bye": false
     },
     {
       "week": "26-4-10",
-      "week_index": 9,
+      "week_index": 14,
       "round": 5,
       "opponent": "Dani Masom",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1538.5118,
-      "elo_after": 1555.3438,
-      "opp_elo": 1498.6948,
+      "elo_before": 1539.0555,
+      "elo_after": 1555.4425,
+      "opp_elo": 1490.969,
       "is_bye": false
     }
   ]

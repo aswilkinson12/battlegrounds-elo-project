@@ -1,7 +1,7 @@
 [
   {
     "player": "Kenton Najdzien",
-    "elo": 1746.39,
+    "elo": 1747.55,
     "matches": 80,
     "wins": 52,
     "losses": 23,
@@ -9,63 +9,55 @@
   },
   {
     "player": "Milo Brown",
-    "elo": 1728.56,
+    "elo": 1732.17,
     "matches": 90,
     "wins": 57,
     "losses": 22,
     "draws": 11
   },
   {
-    "player": "Anthony Wilkinson",
-    "elo": 1680.48,
-    "matches": 151,
-    "wins": 86,
-    "losses": 52,
-    "draws": 13
+    "player": "Logan Hesch",
+    "elo": 1722.95,
+    "matches": 94,
+    "wins": 55,
+    "losses": 32,
+    "draws": 7
   },
   {
-    "player": "Nathan Choi",
-    "elo": 1675.16,
-    "matches": 125,
-    "wins": 79,
-    "losses": 40,
-    "draws": 6
+    "player": "David Van Hise",
+    "elo": 1695.89,
+    "matches": 61,
+    "wins": 41,
+    "losses": 18,
+    "draws": 2
   },
   {
     "player": "Autumn Rossa",
-    "elo": 1660.32,
+    "elo": 1664.16,
     "matches": 43,
     "wins": 26,
     "losses": 14,
     "draws": 3
   },
   {
-    "player": "Logan Hesch",
-    "elo": 1655.46,
-    "matches": 90,
-    "wins": 52,
+    "player": "Amy Altman",
+    "elo": 1649.35,
+    "matches": 98,
+    "wins": 57,
     "losses": 32,
-    "draws": 6
+    "draws": 9
   },
   {
-    "player": "David Van Hise",
-    "elo": 1650.86,
-    "matches": 57,
-    "wins": 38,
-    "losses": 17,
-    "draws": 2
-  },
-  {
-    "player": "Phil iwanow",
-    "elo": 1638.96,
-    "matches": 121,
-    "wins": 51,
-    "losses": 58,
-    "draws": 12
+    "player": "Stan Kornacki",
+    "elo": 1621.33,
+    "matches": 105,
+    "wins": 61,
+    "losses": 39,
+    "draws": 5
   },
   {
     "player": "Kevin Thanakit",
-    "elo": 1621.64,
+    "elo": 1620.56,
     "matches": 10,
     "wins": 8,
     "losses": 2,
@@ -73,10 +65,18 @@
   },
   {
     "player": "Becca Blackwood",
-    "elo": 1619.41,
-    "matches": 81,
-    "wins": 45,
-    "losses": 30,
+    "elo": 1619.66,
+    "matches": 85,
+    "wins": 46,
+    "losses": 33,
+    "draws": 6
+  },
+  {
+    "player": "Nathan Choi",
+    "elo": 1616.65,
+    "matches": 128,
+    "wins": 79,
+    "losses": 43,
     "draws": 6
   }
 ]
