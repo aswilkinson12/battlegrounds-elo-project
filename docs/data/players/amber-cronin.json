@@ -1,7 +1,7 @@
 {
   "player": "Amber Cronin",
   "slug": "amber-cronin",
-  "elo": 1431.83,
+  "elo": 1432.5,
   "matches_count": 51,
   "wins": 18,
   "losses": 32,
@@ -589,8 +589,8 @@
       "result": "W",
       "score": 1.0,
       "elo_before": 1423.689,
-      "elo_after": 1454.4371,
-      "opp_elo": 1674.6346,
+      "elo_after": 1454.6235,
+      "opp_elo": 1680.2093,
       "is_bye": false
     },
     {
@@ -600,8 +600,8 @@
       "opponent": "Tom Kotcher",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1454.4371,
-      "elo_after": 1475.9145,
+      "elo_before": 1454.6235,
+      "elo_after": 1476.091,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -612,8 +612,8 @@
       "opponent": "Evan Hamlin",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1475.9145,
-      "elo_after": 1458.2296,
+      "elo_before": 1476.091,
+      "elo_after": 1458.3964,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -624,9 +624,9 @@
       "opponent": "David Van Hise",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1458.2296,
-      "elo_after": 1447.8267,
-      "opp_elo": 1627.7138,
+      "elo_before": 1458.3964,
+      "elo_after": 1448.199,
+      "opp_elo": 1632.6339,
       "is_bye": false
     },
     {
@@ -636,9 +636,9 @@
       "opponent": "Hex Dowd",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1447.8267,
-      "elo_after": 1431.8309,
-      "opp_elo": 1503.2263,
+      "elo_before": 1448.199,
+      "elo_after": 1432.5044,
+      "opp_elo": 1509.2629,
       "is_bye": false
     }
   ]

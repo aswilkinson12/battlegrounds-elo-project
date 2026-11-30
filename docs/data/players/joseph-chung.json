@@ -1,7 +1,7 @@
 {
   "player": "Joseph Chung",
   "slug": "joseph-chung",
-  "elo": 1455.63,
+  "elo": 1455.64,
   "matches_count": 32,
   "wins": 12,
   "losses": 20,
@@ -398,8 +398,8 @@
       "result": "W",
       "score": 1.0,
       "elo_before": 1436.2414,
-      "elo_after": 1455.6273,
-      "opp_elo": 1443.2992,
+      "elo_after": 1455.6393,
+      "opp_elo": 1443.5187,
       "is_bye": false
     }
   ]

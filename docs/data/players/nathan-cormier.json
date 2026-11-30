@@ -1,7 +1,7 @@
 {
   "player": "Nathan Cormier",
   "slug": "nathan-cormier",
-  "elo": 1474.22,
+  "elo": 1474.55,
   "matches_count": 118,
   "wins": 52,
   "losses": 61,
@@ -1371,8 +1371,8 @@
       "result": "L",
       "score": 0.0,
       "elo_before": 1480.2675,
-      "elo_after": 1462.5134,
-      "opp_elo": 1503.083,
+      "elo_after": 1462.9237,
+      "opp_elo": 1510.6298,
       "is_bye": false
     },
     {
@@ -1382,8 +1382,8 @@
       "opponent": "Evan Hamlin",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1462.5134,
-      "elo_after": 1445.5555,
+      "elo_before": 1462.9237,
+      "elo_after": 1445.9436,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -1394,8 +1394,8 @@
       "opponent": "Josh Kibbe",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1445.5555,
-      "elo_after": 1467.5087,
+      "elo_before": 1445.9436,
+      "elo_after": 1467.8761,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -1406,8 +1406,8 @@
       "opponent": "Dylan Shanes",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1467.5087,
-      "elo_after": 1450.2804,
+      "elo_before": 1467.8761,
+      "elo_after": 1450.6278,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -1418,8 +1418,8 @@
       "opponent": "Amy Altman",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1450.2804,
-      "elo_after": 1474.2186,
+      "elo_before": 1450.6278,
+      "elo_after": 1474.5483,
       "opp_elo": 1542.7004,
       "is_bye": false
     }

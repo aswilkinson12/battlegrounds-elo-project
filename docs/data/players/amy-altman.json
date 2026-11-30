@@ -1,7 +1,7 @@
 {
   "player": "Amy Altman",
   "slug": "amy-altman",
-  "elo": 1518.76,
+  "elo": 1518.78,
   "matches_count": 98,
   "wins": 57,
   "losses": 32,
@@ -1201,8 +1201,8 @@
       "result": "L",
       "score": 0.0,
       "elo_before": 1542.7004,
-      "elo_after": 1518.7622,
-      "opp_elo": 1450.2804,
+      "elo_after": 1518.7799,
+      "opp_elo": 1450.6278,
       "is_bye": false
     }
   ]

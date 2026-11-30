@@ -1,7 +1,7 @@
 {
   "player": "Bradley Skubic",
   "slug": "bradley-skubic",
-  "elo": 1547.6,
+  "elo": 1554.57,
   "matches_count": 110,
   "wins": 58,
   "losses": 37,
@@ -1239,8 +1239,8 @@
       "result": "W",
       "score": 1.0,
       "elo_before": 1561.2397,
-      "elo_after": 1578.0401,
-      "opp_elo": 1520.8371,
+      "elo_after": 1578.426,
+      "opp_elo": 1527.9736,
       "is_bye": false
     },
     {
@@ -1250,21 +1250,21 @@
       "opponent": "Mike Adams",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1578.0401,
-      "elo_after": 1552.1959,
-      "opp_elo": 1447.0089,
+      "elo_before": 1578.426,
+      "elo_after": 1552.9179,
+      "opp_elo": 1454.4066,
       "is_bye": false
     },
     {
       "week": "26-11-13",
       "week_index": 35,
       "round": 3,
-      "opponent": "phillip iwanow",
+      "opponent": "Phil iwanow",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1552.1959,
-      "elo_after": 1568.3628,
-      "opp_elo": 1500.0,
+      "elo_before": 1552.9179,
+      "elo_after": 1576.765,
+      "opp_elo": 1643.5543,
       "is_bye": false
     },
     {
@@ -1274,9 +1274,9 @@
       "opponent": "David Van Hise",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1568.3628,
-      "elo_after": 1553.127,
-      "opp_elo": 1638.1167,
+      "elo_before": 1576.765,
+      "elo_after": 1561.335,
+      "opp_elo": 1642.8313,
       "is_bye": false
     },
     {
@@ -1286,8 +1286,8 @@
       "opponent": "Becca Blackwood",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1553.127,
-      "elo_after": 1574.5787,
+      "elo_before": 1561.335,
+      "elo_after": 1582.3441,
       "opp_elo": 1598.2107,
       "is_bye": false
     },
@@ -1298,8 +1298,8 @@
       "opponent": "Dylan Shanes",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1574.5787,
-      "elo_after": 1589.5617,
+      "elo_before": 1582.3441,
+      "elo_after": 1596.9235,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -1310,8 +1310,8 @@
       "opponent": "Evan Hamlin",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1589.5617,
-      "elo_after": 1565.7696,
+      "elo_before": 1596.9235,
+      "elo_after": 1572.7564,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -1322,9 +1322,9 @@
       "opponent": "Stan Kornacki",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1565.7696,
-      "elo_after": 1547.6043,
-      "opp_elo": 1581.0431,
+      "elo_before": 1572.7564,
+      "elo_after": 1554.5732,
+      "opp_elo": 1587.7018,
       "is_bye": false
     }
   ]

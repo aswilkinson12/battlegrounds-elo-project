@@ -1,7 +1,7 @@
 {
   "player": "Stella Burfeind",
   "slug": "stella-burfeind",
-  "elo": 1484.06,
+  "elo": 1484.39,
   "matches_count": 93,
   "wins": 42,
   "losses": 45,
@@ -1128,8 +1128,8 @@
       "result": "W",
       "score": 1.0,
       "elo_before": 1472.4601,
-      "elo_after": 1493.1821,
-      "opp_elo": 1504.0367,
+      "elo_after": 1493.5476,
+      "opp_elo": 1510.7873,
       "is_bye": false
     },
     {
@@ -1139,8 +1139,8 @@
       "opponent": "Daniel Hernandez",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1493.1821,
-      "elo_after": 1504.5748,
+      "elo_before": 1493.5476,
+      "elo_after": 1504.9235,
       "opp_elo": 1345.8315,
       "is_bye": false
     },
@@ -1151,8 +1151,8 @@
       "opponent": "Raul Bottrell-Rogers",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1504.5748,
-      "elo_after": 1484.0647,
+      "elo_before": 1504.9235,
+      "elo_after": 1484.3945,
       "opp_elo": 1476.9031,
       "is_bye": false
     }

@@ -16,20 +16,20 @@
     "draws": 5
   },
   {
-    "player": "Logan Hesch",
-    "elo": 1657.14,
-    "matches": 94,
-    "wins": 55,
-    "losses": 32,
-    "draws": 7
-  },
-  {
     "player": "David Van Hise",
-    "elo": 1653.35,
+    "elo": 1658.26,
     "matches": 61,
     "wins": 41,
     "losses": 18,
     "draws": 2
+  },
+  {
+    "player": "Logan Hesch",
+    "elo": 1657.41,
+    "matches": 94,
+    "wins": 55,
+    "losses": 32,
+    "draws": 7
   },
   {
     "player": "Autumn Rossa",
@@ -38,14 +38,6 @@
     "wins": 26,
     "losses": 14,
     "draws": 3
-  },
-  {
-    "player": "Phil iwanow",
-    "elo": 1628.56,
-    "matches": 121,
-    "wins": 51,
-    "losses": 58,
-    "draws": 12
   },
   {
     "player": "Kevin Thanakit",
@@ -57,7 +49,7 @@
   },
   {
     "player": "Anthony Wilkinson",
-    "elo": 1616.18,
+    "elo": 1616.46,
     "matches": 155,
     "wins": 88,
     "losses": 54,
@@ -65,7 +57,7 @@
   },
   {
     "player": "Stan Kornacki",
-    "elo": 1599.21,
+    "elo": 1605.89,
     "matches": 105,
     "wins": 61,
     "losses": 39,
@@ -88,20 +80,28 @@
     "draws": 1
   },
   {
+    "player": "Phil iwanow",
+    "elo": 1577.44,
+    "matches": 134,
+    "wins": 58,
+    "losses": 64,
+    "draws": 12
+  },
+  {
+    "player": "Nathan Choi",
+    "elo": 1570.58,
+    "matches": 139,
+    "wins": 86,
+    "losses": 46,
+    "draws": 7
+  },
+  {
     "player": "Isharah Considine",
     "elo": 1567.32,
     "matches": 44,
     "wins": 22,
     "losses": 19,
     "draws": 3
-  },
-  {
-    "player": "Nathan Choi",
-    "elo": 1564.14,
-    "matches": 139,
-    "wins": 86,
-    "losses": 46,
-    "draws": 7
   },
   {
     "player": "Bailey Sarkis",
@@ -137,7 +137,7 @@
   },
   {
     "player": "Bradley Skubic",
-    "elo": 1547.6,
+    "elo": 1554.57,
     "matches": 110,
     "wins": 58,
     "losses": 37,
@@ -145,11 +145,19 @@
   },
   {
     "player": "Becca Blackwood",
-    "elo": 1546.96,
+    "elo": 1547.33,
     "matches": 85,
     "wins": 46,
     "losses": 33,
     "draws": 6
+  },
+  {
+    "player": "Hex Dowd",
+    "elo": 1524.96,
+    "matches": 100,
+    "wins": 44,
+    "losses": 53,
+    "draws": 3
   },
   {
     "player": "Mike Laing",
@@ -160,16 +168,8 @@
     "draws": 1
   },
   {
-    "player": "Hex Dowd",
-    "elo": 1519.22,
-    "matches": 100,
-    "wins": 44,
-    "losses": 53,
-    "draws": 3
-  },
-  {
     "player": "Amy Altman",
-    "elo": 1518.76,
+    "elo": 1518.78,
     "matches": 98,
     "wins": 57,
     "losses": 32,
@@ -209,7 +209,7 @@
   },
   {
     "player": "Raul Bottrell-Rogers",
-    "elo": 1497.41,
+    "elo": 1497.43,
     "matches": 43,
     "wins": 20,
     "losses": 23,
@@ -257,7 +257,7 @@
   },
   {
     "player": "Stella Burfeind",
-    "elo": 1484.06,
+    "elo": 1484.39,
     "matches": 93,
     "wins": 42,
     "losses": 45,
@@ -281,7 +281,7 @@
   },
   {
     "player": "Nathan Cormier",
-    "elo": 1474.22,
+    "elo": 1474.55,
     "matches": 118,
     "wins": 52,
     "losses": 61,
@@ -294,6 +294,14 @@
     "wins": 11,
     "losses": 14,
     "draws": 3
+  },
+  {
+    "player": "Mike Adams",
+    "elo": 1465.47,
+    "matches": 118,
+    "wins": 49,
+    "losses": 61,
+    "draws": 8
   },
   {
     "player": "Elias Medrano",
@@ -310,14 +318,6 @@
     "wins": 10,
     "losses": 12,
     "draws": 2
-  },
-  {
-    "player": "Mike Adams",
-    "elo": 1460.31,
-    "matches": 118,
-    "wins": 49,
-    "losses": 61,
-    "draws": 8
   },
   {
     "player": "Andy Perez",
@@ -337,7 +337,7 @@
   },
   {
     "player": "Joseph Chung",
-    "elo": 1455.63,
+    "elo": 1455.64,
     "matches": 32,
     "wins": 12,
     "losses": 20,
@@ -345,7 +345,7 @@
   },
   {
     "player": "Dani Masom",
-    "elo": 1448.39,
+    "elo": 1448.6,
     "matches": 95,
     "wins": 44,
     "losses": 47,
@@ -361,7 +361,7 @@
   },
   {
     "player": "Amber Cronin",
-    "elo": 1431.83,
+    "elo": 1432.5,
     "matches": 51,
     "wins": 18,
     "losses": 32,
@@ -433,7 +433,7 @@
   },
   {
     "player": "Daniel Hernandez",
-    "elo": 1320.78,
+    "elo": 1320.8,
     "matches": 84,
     "wins": 23,
     "losses": 60,

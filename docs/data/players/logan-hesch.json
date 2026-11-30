@@ -1,7 +1,7 @@
 {
   "player": "Logan Hesch",
   "slug": "logan-hesch",
-  "elo": 1657.14,
+  "elo": 1657.41,
   "matches_count": 94,
   "wins": 55,
   "losses": 32,
@@ -1094,8 +1094,8 @@
       "result": "L",
       "score": 0.0,
       "elo_before": 1645.9129,
-      "elo_after": 1621.811,
-      "opp_elo": 1550.2746,
+      "elo_after": 1621.8117,
+      "opp_elo": 1550.2888,
       "is_bye": false
     },
     {
@@ -1105,9 +1105,9 @@
       "opponent": "Mike Adams",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1621.811,
-      "elo_after": 1633.6357,
-      "opp_elo": 1483.7704,
+      "elo_before": 1621.8117,
+      "elo_after": 1633.9385,
+      "opp_elo": 1490.1699,
       "is_bye": false
     },
     {
@@ -1117,8 +1117,8 @@
       "opponent": "Jon Rusczyk",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1633.6357,
-      "elo_after": 1645.6679,
+      "elo_before": 1633.9385,
+      "elo_after": 1645.9564,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -1129,8 +1129,8 @@
       "opponent": "Tom Kessler",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1645.6679,
-      "elo_after": 1657.138,
+      "elo_before": 1645.9564,
+      "elo_after": 1657.4132,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -1141,8 +1141,8 @@
       "opponent": "Evan Hamlin",
       "result": "ID",
       "score": 0.5,
-      "elo_before": 1657.138,
-      "elo_after": 1657.138,
+      "elo_before": 1657.4132,
+      "elo_after": 1657.4132,
       "opp_elo": 1500.0,
       "is_bye": false
     }

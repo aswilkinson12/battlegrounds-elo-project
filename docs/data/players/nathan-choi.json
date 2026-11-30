@@ -1,7 +1,7 @@
 {
   "player": "Nathan Choi",
   "slug": "nathan-choi",
-  "elo": 1564.14,
+  "elo": 1570.58,
   "matches_count": 139,
   "wins": 86,
   "losses": 46,
@@ -1689,12 +1689,12 @@
       "week": "26-11-13",
       "week_index": 35,
       "round": 4,
-      "opponent": "phillip iwanow",
+      "opponent": "Phil iwanow",
       "result": "L",
       "score": 0.0,
       "elo_before": 1587.847,
-      "elo_after": 1564.1428,
-      "opp_elo": 1500.0,
+      "elo_after": 1570.5844,
+      "opp_elo": 1619.7071,
       "is_bye": false
     }
   ]

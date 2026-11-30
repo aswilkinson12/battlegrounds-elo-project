@@ -1,7 +1,7 @@
 {
   "player": "Daniel Hernandez",
   "slug": "daniel-hernandez",
-  "elo": 1320.78,
+  "elo": 1320.8,
   "matches_count": 84,
   "wins": 23,
   "losses": 60,
@@ -1054,8 +1054,8 @@
       "result": "L",
       "score": 0.0,
       "elo_before": 1345.8315,
-      "elo_after": 1334.4389,
-      "opp_elo": 1493.1821,
+      "elo_after": 1334.4556,
+      "opp_elo": 1493.5476,
       "is_bye": false
     },
     {
@@ -1065,9 +1065,9 @@
       "opponent": "Dani Masom",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1334.4389,
-      "elo_after": 1320.7758,
-      "opp_elo": 1434.7258,
+      "elo_before": 1334.4556,
+      "elo_after": 1320.8028,
+      "opp_elo": 1434.9461,
       "is_bye": false
     }
   ]

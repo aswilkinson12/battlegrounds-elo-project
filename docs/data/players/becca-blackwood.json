@@ -1,7 +1,7 @@
 {
   "player": "Becca Blackwood",
   "slug": "becca-blackwood",
-  "elo": 1546.96,
+  "elo": 1547.33,
   "matches_count": 85,
   "wins": 46,
   "losses": 33,
@@ -987,8 +987,8 @@
       "result": "L",
       "score": 0.0,
       "elo_before": 1598.2107,
-      "elo_after": 1576.759,
-      "opp_elo": 1553.127,
+      "elo_after": 1577.2016,
+      "opp_elo": 1561.335,
       "is_bye": false
     },
     {
@@ -998,8 +998,8 @@
       "opponent": "Tom Kotcher",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1576.759,
-      "elo_after": 1553.6283,
+      "elo_before": 1577.2016,
+      "elo_after": 1554.0479,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -1010,8 +1010,8 @@
       "opponent": "Josh Kibbe",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1553.6283,
-      "elo_after": 1569.7186,
+      "elo_before": 1554.0479,
+      "elo_after": 1570.1158,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -1022,8 +1022,8 @@
       "opponent": "Sean Marks",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1569.7186,
-      "elo_after": 1546.9563,
+      "elo_before": 1570.1158,
+      "elo_after": 1547.3326,
       "opp_elo": 1500.0,
       "is_bye": false
     }

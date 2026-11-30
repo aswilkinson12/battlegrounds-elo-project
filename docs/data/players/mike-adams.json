@@ -1,7 +1,7 @@
 {
   "player": "Mike Adams",
   "slug": "mike-adams",
-  "elo": 1460.31,
+  "elo": 1465.47,
   "matches_count": 118,
   "wins": 49,
   "losses": 61,
@@ -1377,8 +1377,8 @@
       "result": "L",
       "score": 0.0,
       "elo_before": 1451.8745,
-      "elo_after": 1443.2992,
-      "opp_elo": 1666.0593,
+      "elo_after": 1443.5187,
+      "opp_elo": 1671.8535,
       "is_bye": false
     },
     {
@@ -1388,8 +1388,8 @@
       "opponent": "Joseph Chung",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1443.2992,
-      "elo_after": 1423.9133,
+      "elo_before": 1443.5187,
+      "elo_after": 1424.1207,
       "opp_elo": 1436.2414,
       "is_bye": false
     },
@@ -1397,12 +1397,12 @@
       "week": "26-11-13",
       "week_index": 35,
       "round": 1,
-      "opponent": "phillip iwanow",
+      "opponent": "Phil iwanow",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1423.9133,
-      "elo_after": 1447.0089,
-      "opp_elo": 1500.0,
+      "elo_before": 1424.1207,
+      "elo_after": 1454.4066,
+      "opp_elo": 1661.7027,
       "is_bye": false
     },
     {
@@ -1412,9 +1412,9 @@
       "opponent": "Bradley Skubic",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1447.0089,
-      "elo_after": 1472.8531,
-      "opp_elo": 1578.0401,
+      "elo_before": 1454.4066,
+      "elo_after": 1479.9147,
+      "opp_elo": 1578.426,
       "is_bye": false
     },
     {
@@ -1424,8 +1424,8 @@
       "opponent": "Philip Petronis",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1472.8531,
-      "elo_after": 1455.3347,
+      "elo_before": 1479.9147,
+      "elo_after": 1462.0119,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -1436,8 +1436,8 @@
       "opponent": "Anthony Wilkinson",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1455.3347,
-      "elo_after": 1483.7704,
+      "elo_before": 1462.0119,
+      "elo_after": 1490.1699,
       "opp_elo": 1644.6203,
       "is_bye": false
     },
@@ -1448,9 +1448,9 @@
       "opponent": "Logan Hesch",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1483.7704,
-      "elo_after": 1471.9457,
-      "opp_elo": 1621.811,
+      "elo_before": 1490.1699,
+      "elo_after": 1478.0431,
+      "opp_elo": 1621.8117,
       "is_bye": false
     },
     {
@@ -1460,8 +1460,8 @@
       "opponent": "bradley lusignan",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1471.9457,
-      "elo_after": 1454.4766,
+      "elo_before": 1478.0431,
+      "elo_after": 1460.2423,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -1472,8 +1472,8 @@
       "opponent": "Sean Marks",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1454.4766,
-      "elo_after": 1437.9519,
+      "elo_before": 1460.2423,
+      "elo_after": 1443.407,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -1484,8 +1484,8 @@
       "opponent": "Josh Kibbe",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1437.9519,
-      "elo_after": 1460.3095,
+      "elo_before": 1443.407,
+      "elo_after": 1465.4748,
       "opp_elo": 1500.0,
       "is_bye": false
     }

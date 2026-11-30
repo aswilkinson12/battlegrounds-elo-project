@@ -1,7 +1,7 @@
 {
   "player": "Hex Dowd",
   "slug": "hex-dowd",
-  "elo": 1519.22,
+  "elo": 1524.96,
   "matches_count": 100,
   "wins": 44,
   "losses": 53,
@@ -1163,8 +1163,8 @@
       "result": "W",
       "score": 1.0,
       "elo_before": 1514.0765,
-      "elo_after": 1541.6305,
-      "opp_elo": 1682.5695,
+      "elo_after": 1541.9047,
+      "opp_elo": 1688.9093,
       "is_bye": false
     },
     {
@@ -1174,8 +1174,8 @@
       "opponent": "Stan Kornacki",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1541.6305,
-      "elo_after": 1523.3585,
+      "elo_before": 1541.9047,
+      "elo_after": 1523.6176,
       "opp_elo": 1554.9485,
       "is_bye": false
     },
@@ -1183,12 +1183,12 @@
       "week": "26-10-30",
       "week_index": 34,
       "round": 4,
-      "opponent": "phillip iwanow",
+      "opponent": "Phil iwanow",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1523.3585,
-      "elo_after": 1503.083,
-      "opp_elo": 1500.0,
+      "elo_before": 1523.6176,
+      "elo_after": 1510.6298,
+      "opp_elo": 1637.4641,
       "is_bye": false
     },
     {
@@ -1198,8 +1198,8 @@
       "opponent": "Nathan Cormier",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1503.083,
-      "elo_after": 1520.8371,
+      "elo_before": 1510.6298,
+      "elo_after": 1527.9736,
       "opp_elo": 1480.2675,
       "is_bye": false
     },
@@ -1210,8 +1210,8 @@
       "opponent": "Bradley Skubic",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1520.8371,
-      "elo_after": 1504.0367,
+      "elo_before": 1527.9736,
+      "elo_after": 1510.7873,
       "opp_elo": 1561.2397,
       "is_bye": false
     },
@@ -1222,8 +1222,8 @@
       "opponent": "Stella Burfeind",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1504.0367,
-      "elo_after": 1483.3146,
+      "elo_before": 1510.7873,
+      "elo_after": 1489.6998,
       "opp_elo": 1472.4601,
       "is_bye": false
     },
@@ -1234,8 +1234,8 @@
       "opponent": "Tom Kotcher",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1483.3146,
-      "elo_after": 1503.2263,
+      "elo_before": 1489.6998,
+      "elo_after": 1509.2629,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -1246,9 +1246,9 @@
       "opponent": "Amber Cronin",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1503.2263,
-      "elo_after": 1519.2222,
-      "opp_elo": 1447.8267,
+      "elo_before": 1509.2629,
+      "elo_after": 1524.9575,
+      "opp_elo": 1448.199,
       "is_bye": false
     }
   ]

@@ -1,7 +1,7 @@
 {
   "player": "Dani Masom",
   "slug": "dani-masom",
-  "elo": 1448.39,
+  "elo": 1448.6,
   "matches_count": 95,
   "wins": 44,
   "losses": 47,
@@ -1142,8 +1142,8 @@
       "result": "L",
       "score": 0.0,
       "elo_before": 1445.0007,
-      "elo_after": 1434.7258,
-      "opp_elo": 1617.4389,
+      "elo_after": 1434.9461,
+      "opp_elo": 1622.5793,
       "is_bye": false
     },
     {
@@ -1153,8 +1153,8 @@
       "opponent": "Bye",
       "result": "BYE",
       "is_bye": true,
-      "elo_before": 1434.7258,
-      "elo_after": 1434.7258,
+      "elo_before": 1434.9461,
+      "elo_after": 1434.9461,
       "opp_elo": null
     },
     {
@@ -1164,9 +1164,9 @@
       "opponent": "Daniel Hernandez",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1434.7258,
-      "elo_after": 1448.3889,
-      "opp_elo": 1334.4389,
+      "elo_before": 1434.9461,
+      "elo_after": 1448.599,
+      "opp_elo": 1334.4556,
       "is_bye": false
     }
   ]

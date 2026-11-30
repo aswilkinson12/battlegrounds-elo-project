@@ -1,7 +1,7 @@
 {
   "player": "Stan Kornacki",
   "slug": "stan-kornacki",
-  "elo": 1599.21,
+  "elo": 1605.89,
   "matches_count": 105,
   "wins": 61,
   "losses": 39,
@@ -1224,8 +1224,8 @@
       "result": "W",
       "score": 1.0,
       "elo_before": 1554.9485,
-      "elo_after": 1573.2205,
-      "opp_elo": 1541.6305,
+      "elo_after": 1573.2355,
+      "opp_elo": 1541.9047,
       "is_bye": false
     },
     {
@@ -1235,8 +1235,8 @@
       "opponent": "Tom Kessler",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1573.2205,
-      "elo_after": 1550.2746,
+      "elo_before": 1573.2355,
+      "elo_after": 1550.2888,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -1247,8 +1247,8 @@
       "opponent": "Logan Hesch",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1550.2746,
-      "elo_after": 1574.3765,
+      "elo_before": 1550.2888,
+      "elo_after": 1574.39,
       "opp_elo": 1645.9129,
       "is_bye": false
     },
@@ -1256,12 +1256,12 @@
       "week": "26-11-20",
       "week_index": 36,
       "round": 1,
-      "opponent": "phillip iwanow",
+      "opponent": "Phil iwanow",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1574.3765,
-      "elo_after": 1589.3701,
-      "opp_elo": 1500.0,
+      "elo_before": 1574.39,
+      "elo_after": 1596.7757,
+      "opp_elo": 1636.9697,
       "is_bye": false
     },
     {
@@ -1271,8 +1271,8 @@
       "opponent": "Tom Kessler",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1589.3701,
-      "elo_after": 1565.5878,
+      "elo_before": 1596.7757,
+      "elo_after": 1572.6161,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -1283,8 +1283,8 @@
       "opponent": "Tom Kotcher",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1565.5878,
-      "elo_after": 1581.0431,
+      "elo_before": 1572.6161,
+      "elo_after": 1587.7018,
       "opp_elo": 1500.0,
       "is_bye": false
     },
@@ -1295,9 +1295,9 @@
       "opponent": "Bradley Skubic",
       "result": "W",
       "score": 1.0,
-      "elo_before": 1581.0431,
-      "elo_after": 1599.2084,
-      "opp_elo": 1565.7696,
+      "elo_before": 1587.7018,
+      "elo_after": 1605.885,
+      "opp_elo": 1572.7564,
       "is_bye": false
     }
   ]
