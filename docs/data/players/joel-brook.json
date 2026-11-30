@@ -1,7 +1,7 @@
 {
   "player": "Joel Brook",
   "slug": "joel-brook",
-  "elo": 1491.05,
+  "elo": 1491.57,
   "matches_count": 8,
   "wins": 4,
   "losses": 4,
@@ -80,27 +80,27 @@
       "is_bye": false
     },
     {
-      "week": "26-5-08",
-      "week_index": 17,
+      "week": "26-05-08",
+      "week_index": 12,
       "round": 1,
       "opponent": "Ran Guo",
       "result": "L",
       "score": 0.0,
       "elo_before": 1537.0217,
-      "elo_after": 1520.7065,
-      "opp_elo": 1586.4462,
+      "elo_after": 1520.7011,
+      "opp_elo": 1586.346,
       "is_bye": false
     },
     {
-      "week": "26-5-08",
-      "week_index": 17,
+      "week": "26-05-08",
+      "week_index": 12,
       "round": 2,
       "opponent": "Daniel Hernandez",
       "result": "L",
       "score": 0.0,
-      "elo_before": 1520.7065,
-      "elo_after": 1491.0514,
-      "opp_elo": 1300.4364,
+      "elo_before": 1520.7011,
+      "elo_after": 1491.5749,
+      "opp_elo": 1314.2315,
       "is_bye": false
     }
   ]
