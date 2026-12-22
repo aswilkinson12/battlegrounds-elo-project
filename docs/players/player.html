@@ -176,6 +176,21 @@
     return { w, l, d };
   }
 
+  // Like recordWLD, but keeps played draws (D) and intentional draws (ID) apart.
+  function recordSplit(list) {
+    let w = 0, l = 0, d = 0, id = 0;
+    for (const m of list) {
+      if (m.is_bye || String(m.result) === "BYE" || String(m.opponent) === "***Bye***") continue;
+
+      const r = String(m.result || "");
+      if (r === "W") w += 1;
+      else if (r === "L") l += 1;
+      else if (r === "D") d += 1;
+      else if (r === "ID") id += 1;
+    }
+    return { w, l, d, id };
+  }
+
   const PLAYERS_INDEX_URL = "../data/players_index.json";
 
   function showError(msg) {
@@ -430,9 +445,12 @@
       document.getElementById("title").textContent = playerData.player;
       document.getElementById("playerName").textContent = playerData.player;
       document.getElementById("eloPill").textContent = `Rating: ${safeNum(playerData.elo).toFixed(2)}`;
-      document.getElementById("recordPill").textContent =
-        `W-L-D: ${playerData.wins}-${playerData.losses}-${playerData.draws}`;
       const all = Array.isArray(playerData.matches) ? playerData.matches : [];
+      // The JSON's "draws" total lumps played draws and intentional draws together,
+      // so count them separately from the match list.
+      const rec = recordSplit(all);
+      document.getElementById("recordPill").textContent =
+        `W-L-D-ID: ${rec.w}-${rec.l}-${rec.d}-${rec.id}`;
       const matchCount = all.filter(m => !m.is_bye && String(m.result) !== "BYE" && String(m.opponent) !== "***Bye***").length;
       document.getElementById("gamesPill").textContent = `Matches: ${matchCount}`;
       document.getElementById("gamesPill").textContent = `Matches: ${matchCount}`;
