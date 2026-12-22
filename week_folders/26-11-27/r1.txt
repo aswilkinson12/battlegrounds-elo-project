@@ -1,0 +1,13 @@
+Round 1
+
+Table  Player                          Opponent                        Points
+-------------------------------------------------------------------------------
+       Jon Rusczyk                     ***Bye***                       6     
+3      Anthony Wilkinson               Stan Kornacki                   3-0   
+2      Mike Adams                      Ran Guo                         0-3   
+4      Nathan Choi                     Roopak Dasararaju               3-0   
+1      phillip iwanow                  Veronica Kirtley                3-0   
+2      Ran Guo                         Mike Adams                      3-0   
+4      Roopak Dasararaju               Nathan Choi                     0-3   
+3      Stan Kornacki                   Anthony Wilkinson               0-3   
+1      Veronica Kirtley                phillip iwanow                  0-3   

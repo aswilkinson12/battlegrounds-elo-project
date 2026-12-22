@@ -1,10 +1,10 @@
 {
   "player": "Veronica Kirtley",
   "slug": "veronica-kirtley",
-  "elo": 1558.82,
-  "matches_count": 36,
+  "elo": 1517.11,
+  "matches_count": 38,
   "wins": 19,
-  "losses": 15,
+  "losses": 17,
   "draws": 2,
   "matches": [
     {
@@ -167,7 +167,7 @@
       "week": "26-05-15",
       "week_index": 13,
       "round": 3,
-      "opponent": "Phil iwanow",
+      "opponent": "Phil Iwanow",
       "result": "L",
       "score": 0.0,
       "elo_before": 1500.9957,
@@ -371,7 +371,7 @@
       "week": "26-09-18",
       "week_index": 31,
       "round": 5,
-      "opponent": "Phil iwanow",
+      "opponent": "Phil Iwanow",
       "result": "L",
       "score": 0.0,
       "elo_before": 1576.748,
@@ -438,6 +438,52 @@
       "elo_after": 1558.8186,
       "opp_elo": 1477.6883,
       "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 1,
+      "opponent": "Phil Iwanow",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1558.8186,
+      "elo_after": 1540.8361,
+      "opp_elo": 1577.4423,
+      "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 2,
+      "opponent": "Mike Adams",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1540.8361,
+      "elo_after": 1517.1056,
+      "opp_elo": 1452.4766,
+      "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 3,
+      "opponent": "Bye",
+      "result": "BYE",
+      "is_bye": true,
+      "elo_before": 1517.1056,
+      "elo_after": 1517.1056,
+      "opp_elo": null
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 4,
+      "opponent": "Bye",
+      "result": "BYE",
+      "is_bye": true,
+      "elo_before": 1517.1056,
+      "elo_after": 1517.1056,
+      "opp_elo": null
     }
   ]
 }

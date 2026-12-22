@@ -1,0 +1,21 @@
+
+Round 2
+
+Table  Player                          Opponent                        Points
+-------------------------------------------------------------------------------
+2      Amy Altman                      Brooks K                        6-3   
+6      Anthony Wilkinson               Josh Kibbe                      3-0   
+1      Becca Blackwood                 phillip iwanow                  6-3   
+2      Brooks K                        Amy Altman                      3-6   
+3      Devon O’Donnell                 Tom Kessler                     3-6   
+7      Dylan Roberts                   Tom Kotcher                     0-3   
+4      Evan Hamlin                     Logan Hesch                    6-3   
+6      Josh Kibbe                      Anthony Wilkinson               0-3   
+8      Kenton Najdzien                 Nathan Choi                     0-3   
+4      Logan Hesch                    Evan Hamlin                     3-6   
+5      Mike Adams                      Philip Petronis                 3-0   
+8      Nathan Choi                     Kenton Najdzien                 3-0   
+5      Philip Petronis                 Mike Adams                      0-3   
+1      phillip iwanow                  Becca Blackwood                 3-6   
+3      Tom Kessler                     Devon O’Donnell                 6-3   
+7      Tom Kotcher                     Dylan Roberts                   3-0   

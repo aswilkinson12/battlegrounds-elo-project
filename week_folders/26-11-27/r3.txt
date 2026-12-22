@@ -1,0 +1,13 @@
+Round 3
+
+Table  Player                          Opponent                        Points
+-------------------------------------------------------------------------------
+2      Anthony Wilkinson               Mike Adams                      6-6   
+3      Jon Rusczyk                     Nathan Choi                     3-6   
+2      Mike Adams                      Anthony Wilkinson               6-6   
+3      Nathan Choi                     Jon Rusczyk                     6-3   
+1      phillip iwanow                  Ran Guo                         9-6   
+1      Ran Guo                         phillip iwanow                  6-9   
+4      Roopak Dasararaju               Stan Kornacki                   6-0   
+4      Stan Kornacki                   Roopak Dasararaju               0-6   
+       Veronica Kirtley                ***Bye***                       6   

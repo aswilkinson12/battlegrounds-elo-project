@@ -1,13 +1,5 @@
 [
   {
-    "player": "Kenton Najdzien",
-    "elo": 1746.39,
-    "matches": 80,
-    "wins": 52,
-    "losses": 23,
-    "draws": 5
-  },
-  {
     "player": "Milo Brown",
     "elo": 1728.56,
     "matches": 90,
@@ -17,10 +9,10 @@
   },
   {
     "player": "Logan Hesch",
-    "elo": 1699.95,
-    "matches": 94,
-    "wins": 55,
-    "losses": 32,
+    "elo": 1682.94,
+    "matches": 98,
+    "wins": 57,
+    "losses": 34,
     "draws": 7
   },
   {
@@ -40,28 +32,36 @@
     "draws": 2
   },
   {
+    "player": "Kenton Najdzien",
+    "elo": 1656.6,
+    "matches": 83,
+    "wins": 52,
+    "losses": 26,
+    "draws": 5
+  },
+  {
     "player": "Anthony Wilkinson",
-    "elo": 1648.61,
-    "matches": 155,
-    "wins": 88,
-    "losses": 54,
+    "elo": 1637.22,
+    "matches": 163,
+    "wins": 93,
+    "losses": 57,
     "draws": 13
   },
   {
-    "player": "Phil iwanow",
-    "elo": 1638.96,
-    "matches": 121,
-    "wins": 51,
-    "losses": 58,
-    "draws": 12
+    "player": "Nathan Choi",
+    "elo": 1635.3,
+    "matches": 136,
+    "wins": 84,
+    "losses": 46,
+    "draws": 6
   },
   {
-    "player": "Stan Kornacki",
-    "elo": 1636.03,
-    "matches": 105,
-    "wins": 61,
-    "losses": 39,
-    "draws": 5
+    "player": "Ran Guo",
+    "elo": 1622.2,
+    "matches": 39,
+    "wins": 24,
+    "losses": 14,
+    "draws": 1
   },
   {
     "player": "Kevin Thanakit",
@@ -72,11 +72,11 @@
     "draws": 0
   },
   {
-    "player": "Ran Guo",
-    "elo": 1595.25,
-    "matches": 35,
-    "wins": 21,
-    "losses": 13,
-    "draws": 1
+    "player": "Becca Blackwood",
+    "elo": 1621.15,
+    "matches": 89,
+    "wins": 49,
+    "losses": 33,
+    "draws": 7
   }
 ]

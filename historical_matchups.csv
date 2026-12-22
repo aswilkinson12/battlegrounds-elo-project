@@ -2184,6 +2184,52 @@ Week,WeekIndex,Round,PlayerA,PlayerB,ScoreA,Status,IsID,IsBye
 26-11-20,36.0,4,Jon Rusczyk,Tom Kessler,0.0,OK,False,
 26-11-20,36.0,4,Josh Kibbe,Mike Adams,0.0,OK,False,
 26-11-20,36.0,4,Tom Kotcher,phillip iwanow,1.0,OK,False,
+26-11-27,37.0,1,Anthony Wilkinson,Stan Kornacki,1.0,OK,False,
+26-11-27,37.0,1,Mike Adams,Ran Guo,0.0,OK,False,
+26-11-27,37.0,1,Nathan Choi,Roopak Dasararaju,1.0,OK,False,
+26-11-27,37.0,1,Veronica Kirtley,phillip iwanow,0.0,OK,False,
+26-11-27,37.0,2,Anthony Wilkinson,Jon Rusczyk,1.0,OK,False,
+26-11-27,37.0,2,Mike Adams,Veronica Kirtley,1.0,OK,False,
+26-11-27,37.0,2,Nathan Choi,phillip iwanow,0.0,OK,False,
+26-11-27,37.0,2,Ran Guo,Stan Kornacki,1.0,OK,False,
+26-11-27,37.0,3,Anthony Wilkinson,Mike Adams,0.0,OK,False,
+26-11-27,37.0,3,Jon Rusczyk,Nathan Choi,0.0,OK,False,
+26-11-27,37.0,3,Ran Guo,phillip iwanow,0.0,OK,False,
+26-11-27,37.0,3,Roopak Dasararaju,Stan Kornacki,1.0,OK,False,
+26-11-27,37.0,4,Anthony Wilkinson,Roopak Dasararaju,0.0,OK,False,
+26-11-27,37.0,4,Mike Adams,phillip iwanow,0.5,ID,True,
+26-11-27,37.0,4,Nathan Choi,Ran Guo,0.0,OK,False,
+26-12-04,38.0,1,Amy Altman,Kenton Najdzien,1.0,OK,False,
+26-12-04,38.0,1,Anthony Wilkinson,Logan Hesch,0.0,OK,False,
+26-12-04,38.0,1,Becca Blackwood,Philip Petronis,1.0,OK,False,
+26-12-04,38.0,1,Brooks K,Tom Kotcher,1.0,OK,False,
+26-12-04,38.0,1,Devon O’Donnell,Mike Adams,1.0,OK,False,
+26-12-04,38.0,1,Dylan Roberts,phillip iwanow,0.0,OK,False,
+26-12-04,38.0,1,Evan Hamlin,Josh Kibbe,1.0,OK,False,
+26-12-04,38.0,1,Nathan Choi,Tom Kessler,0.0,OK,False,
+26-12-04,38.0,2,Amy Altman,Brooks K,1.0,OK,False,
+26-12-04,38.0,2,Anthony Wilkinson,Josh Kibbe,1.0,OK,False,
+26-12-04,38.0,2,Becca Blackwood,phillip iwanow,1.0,OK,False,
+26-12-04,38.0,2,Devon O’Donnell,Tom Kessler,0.0,OK,False,
+26-12-04,38.0,2,Dylan Roberts,Tom Kotcher,0.0,OK,False,
+26-12-04,38.0,2,Evan Hamlin,Logan Hesch,1.0,OK,False,
+26-12-04,38.0,2,Kenton Najdzien,Nathan Choi,0.0,OK,False,
+26-12-04,38.0,2,Mike Adams,Philip Petronis,1.0,OK,False,
+26-12-04,38.0,3,Amy Altman,Tom Kessler,0.0,OK,False,
+26-12-04,38.0,3,Anthony Wilkinson,Tom Kotcher,1.0,OK,False,
+26-12-04,38.0,3,Becca Blackwood,Evan Hamlin,1.0,OK,False,
+26-12-04,38.0,3,Brooks K,phillip iwanow,1.0,OK,False,
+26-12-04,38.0,3,Devon O’Donnell,Nathan Choi,0.0,OK,False,
+26-12-04,38.0,3,Dylan Roberts,Philip Petronis,1.0,OK,False,
+26-12-04,38.0,3,Josh Kibbe,Kenton Najdzien,1.0,OK,False,
+26-12-04,38.0,3,Logan Hesch,Mike Adams,1.0,OK,False,
+26-12-04,38.0,4,Amy Altman,Evan Hamlin,1.0,OK,False,
+26-12-04,38.0,4,Anthony Wilkinson,Brooks K,1.0,OK,False,
+26-12-04,38.0,4,Becca Blackwood,Tom Kessler,0.5,ID,True,
+26-12-04,38.0,4,Devon O’Donnell,phillip iwanow,0.0,OK,False,
+26-12-04,38.0,4,Dylan Roberts,Mike Adams,0.0,OK,False,
+26-12-04,38.0,4,Josh Kibbe,Tom Kotcher,0.0,OK,False,
+26-12-04,38.0,4,Logan Hesch,Nathan Choi,0.0,OK,False,
 26-05-15,,1,Amber Cronin,***Bye***,,BYE,False,True
 26-08-28,,1,Andrew Gallien,***Bye***,,BYE,False,True
 26-04-03,,1,Daniel Hernandez,***Bye***,,BYE,False,True
@@ -2193,6 +2239,7 @@ Week,WeekIndex,Round,PlayerA,PlayerB,ScoreA,Status,IsID,IsBye
 26-09-11,,1,Hex Dowd,***Bye***,,BYE,False,True
 26-09-18,,1,Isharah Considine,***Bye***,,BYE,False,True
 26-05-01,,1,John Larochelle,***Bye***,,BYE,False,True
+26-11-27,,1,Jon Rusczyk,***Bye***,,BYE,False,True
 25-12-6_brainstormin_charity_tournament,,1,Joseph Chung,***Bye***,,BYE,False,True
 26-03-20,,1,Logan Hesch,***Bye***,,BYE,False,True
 26-02-13,,1,Mike Laing,***Bye***,,BYE,False,True
@@ -2226,6 +2273,7 @@ Week,WeekIndex,Round,PlayerA,PlayerB,ScoreA,Status,IsID,IsBye
 26-06-05,,2,Philip Petronis,***Bye***,,BYE,False,True
 26-08-28,,2,Philip Petronis,***Bye***,,BYE,False,True
 26-09-11,,2,Raul Bottrell-Rogers,***Bye***,,BYE,False,True
+26-11-27,,2,Roopak Dasararaju,***Bye***,,BYE,False,True
 26-09-04,,2,Stan Kornacki,***Bye***,,BYE,False,True
 26-03-20,,2,Stella Burfeind,***Bye***,,BYE,False,True
 26-08-21,,2,Stella Burfeind,***Bye***,,BYE,False,True
@@ -2252,6 +2300,7 @@ Week,WeekIndex,Round,PlayerA,PlayerB,ScoreA,Status,IsID,IsBye
 26-03-20,,3,Reya Truher,***Bye***,,BYE,False,True
 26-02-13,,3,Sean Marks,***Bye***,,BYE,False,True
 25-12-6_brainstormin_charity_tournament,,3,Terry Eleftherakis,***Bye***,,BYE,False,True
+26-11-27,,3,Veronica Kirtley,***Bye***,,BYE,False,True
 26-08-28,,4,Adam Silvia,***Bye***,,BYE,False,True
 26-09-04,,4,Amy Altman,***Bye***,,BYE,False,True
 26-08-21,,4,Andrew Gallien,***Bye***,,BYE,False,True
@@ -2270,6 +2319,7 @@ Week,WeekIndex,Round,PlayerA,PlayerB,ScoreA,Status,IsID,IsBye
 26-09-18,,4,Stan Kornacki,***Bye***,,BYE,False,True
 26-04-24,,4,Thomas Kotcher,***Bye***,,BYE,False,True
 26-11-13,,4,Tom Kotcher,***Bye***,,BYE,False,True
+26-11-27,,4,Veronica Kirtley,***Bye***,,BYE,False,True
 26-10-30,,4,cory wright,***Bye***,,BYE,False,True
 26-04-10,,5,Adam Silvia,***Bye***,,BYE,False,True
 26-10-02,,5,Chris Hirt,***Bye***,,BYE,False,True

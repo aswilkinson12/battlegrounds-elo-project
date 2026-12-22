@@ -1,10 +1,10 @@
 {
   "player": "Roopak Dasararaju",
   "slug": "roopak-dasararaju",
-  "elo": 1410.45,
-  "matches_count": 19,
-  "wins": 6,
-  "losses": 12,
+  "elo": 1455.76,
+  "matches_count": 22,
+  "wins": 8,
+  "losses": 13,
   "draws": 1,
   "matches": [
     {
@@ -191,7 +191,7 @@
       "week": "26-07-17",
       "week_index": 23,
       "round": 1,
-      "opponent": "Phil iwanow",
+      "opponent": "Phil Iwanow",
       "result": "L",
       "score": 0.0,
       "elo_before": 1480.1951,
@@ -233,6 +233,53 @@
       "elo_before": 1427.6458,
       "elo_after": 1410.4504,
       "opp_elo": 1460.7444,
+      "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 1,
+      "opponent": "Nathan Choi",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1410.4504,
+      "elo_after": 1399.636,
+      "opp_elo": 1570.5844,
+      "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 2,
+      "opponent": "Bye",
+      "result": "BYE",
+      "is_bye": true,
+      "elo_before": 1399.636,
+      "elo_after": 1399.636,
+      "opp_elo": null
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 3,
+      "opponent": "Stan Kornacki",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1399.636,
+      "elo_after": 1427.2156,
+      "opp_elo": 1568.7172,
+      "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 4,
+      "opponent": "Anthony Wilkinson",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1427.2156,
+      "elo_after": 1455.7625,
+      "opp_elo": 1619.2094,
       "is_bye": false
     }
   ]

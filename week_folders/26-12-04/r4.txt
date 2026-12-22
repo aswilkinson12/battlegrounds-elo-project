@@ -1,0 +1,18 @@
+Round 4
+
+Table  Player                          Opponent                        Points
+-------------------------------------------------------------------------------
+2      Amy Altman                      Evan Hamlin                     9-6   
+4      Anthony Wilkinson               Brooks K                        9-6   
+1      Becca Blackwood                 Tom Kessler                     10-10 ID
+4      Brooks K                        Anthony Wilkinson               6-9   
+5      Devon O’Donnell                 phillip iwanow                  3-6   
+7      Dylan Roberts                   Mike Adams                      3-6   
+2      Evan Hamlin                     Amy Altman                      6-9   
+6      Josh Kibbe                      Tom Kotcher                     3-6   
+3      Logan Hesch                    Nathan Choi                     6-9   
+7      Mike Adams                      Dylan Roberts                   6-3   
+3      Nathan Choi                     Logan Hesch                    9-6   
+5      phillip iwanow                  Devon O’Donnell                 6-3   
+1      Tom Kessler                     Becca Blackwood                 10-10 ID
+6      Tom Kotcher                     Josh Kibbe                      6-3   

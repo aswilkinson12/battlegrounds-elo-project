@@ -1,10 +1,10 @@
 {
   "player": "Anthony Wilkinson",
   "slug": "anthony-wilkinson",
-  "elo": 1616.46,
-  "matches_count": 155,
-  "wins": 88,
-  "losses": 54,
+  "elo": 1617.85,
+  "matches_count": 163,
+  "wins": 93,
+  "losses": 57,
   "draws": 13,
   "matches": [
     {
@@ -1631,7 +1631,7 @@
       "week": "26-09-04",
       "week_index": 29,
       "round": 5,
-      "opponent": "Phil iwanow",
+      "opponent": "Phil Iwanow",
       "result": "ID",
       "score": 0.5,
       "elo_before": 1587.3147,
@@ -1865,6 +1865,102 @@
       "elo_before": 1644.6203,
       "elo_after": 1616.4622,
       "opp_elo": 1462.0119,
+      "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 1,
+      "opponent": "Stan Kornacki",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1616.4622,
+      "elo_after": 1634.884,
+      "opp_elo": 1605.885,
+      "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 2,
+      "opponent": "Jon Rusczyk",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1634.884,
+      "elo_after": 1646.8572,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 3,
+      "opponent": "Mike Adams",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1646.8572,
+      "elo_after": 1619.2094,
+      "opp_elo": 1476.2071,
+      "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 4,
+      "opponent": "Roopak Dasararaju",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1619.2094,
+      "elo_after": 1590.6625,
+      "opp_elo": 1427.2156,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-04",
+      "week_index": 38,
+      "round": 1,
+      "opponent": "Logan Hesch",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1590.6625,
+      "elo_after": 1575.2686,
+      "opp_elo": 1657.4132,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-04",
+      "week_index": 38,
+      "round": 2,
+      "opponent": "Josh Kibbe",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1575.2686,
+      "elo_after": 1590.2157,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-04",
+      "week_index": 38,
+      "round": 3,
+      "opponent": "Tom Kotcher",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1590.2157,
+      "elo_after": 1604.3901,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-04",
+      "week_index": 38,
+      "round": 4,
+      "opponent": "Brooks K",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1604.3901,
+      "elo_after": 1617.8471,
+      "opp_elo": 1500.0,
       "is_bye": false
     }
   ]

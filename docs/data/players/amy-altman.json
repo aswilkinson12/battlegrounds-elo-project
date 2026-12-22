@@ -1,10 +1,10 @@
 {
   "player": "Amy Altman",
   "slug": "amy-altman",
-  "elo": 1518.78,
-  "matches_count": 98,
-  "wins": 57,
-  "losses": 32,
+  "elo": 1557.93,
+  "matches_count": 102,
+  "wins": 60,
+  "losses": 33,
   "draws": 9,
   "matches": [
     {
@@ -887,7 +887,7 @@
       "week": "26-08-14",
       "week_index": 26,
       "round": 3,
-      "opponent": "Phil iwanow",
+      "opponent": "Phil Iwanow",
       "result": "W",
       "score": 1.0,
       "elo_before": 1663.8296,
@@ -1137,7 +1137,7 @@
       "week": "26-10-02",
       "week_index": 32,
       "round": 4,
-      "opponent": "Phil iwanow",
+      "opponent": "Phil Iwanow",
       "result": "L",
       "score": 0.0,
       "elo_before": 1618.7284,
@@ -1203,6 +1203,54 @@
       "elo_before": 1542.7004,
       "elo_after": 1518.7799,
       "opp_elo": 1450.6278,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-04",
+      "week_index": 38,
+      "round": 1,
+      "opponent": "Kenton Najdzien",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1518.7799,
+      "elo_after": 1547.1736,
+      "opp_elo": 1707.0458,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-04",
+      "week_index": 38,
+      "round": 2,
+      "opponent": "Brooks K",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1547.1736,
+      "elo_after": 1563.6096,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-04",
+      "week_index": 38,
+      "round": 3,
+      "opponent": "Tom Kessler",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1563.6096,
+      "elo_after": 1541.1693,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-04",
+      "week_index": 38,
+      "round": 4,
+      "opponent": "Evan Hamlin",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1541.1693,
+      "elo_after": 1557.9284,
+      "opp_elo": 1500.0,
       "is_bye": false
     }
   ]

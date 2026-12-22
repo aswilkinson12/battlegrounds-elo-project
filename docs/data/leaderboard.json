@@ -8,14 +8,6 @@
     "draws": 11
   },
   {
-    "player": "Kenton Najdzien",
-    "elo": 1707.05,
-    "matches": 80,
-    "wins": 52,
-    "losses": 23,
-    "draws": 5
-  },
-  {
     "player": "David Van Hise",
     "elo": 1658.26,
     "matches": 61,
@@ -24,20 +16,28 @@
     "draws": 2
   },
   {
-    "player": "Logan Hesch",
-    "elo": 1657.41,
-    "matches": 94,
-    "wins": 55,
-    "losses": 32,
-    "draws": 7
-  },
-  {
     "player": "Autumn Rossa",
     "elo": 1637.11,
     "matches": 43,
     "wins": 26,
     "losses": 14,
     "draws": 3
+  },
+  {
+    "player": "Logan Hesch",
+    "elo": 1633.64,
+    "matches": 98,
+    "wins": 57,
+    "losses": 34,
+    "draws": 7
+  },
+  {
+    "player": "Kenton Najdzien",
+    "elo": 1625.53,
+    "matches": 83,
+    "wins": 52,
+    "losses": 26,
+    "draws": 5
   },
   {
     "player": "Kevin Thanakit",
@@ -49,19 +49,43 @@
   },
   {
     "player": "Anthony Wilkinson",
-    "elo": 1616.46,
-    "matches": 155,
-    "wins": 88,
-    "losses": 54,
+    "elo": 1617.85,
+    "matches": 163,
+    "wins": 93,
+    "losses": 57,
     "draws": 13
   },
   {
-    "player": "Stan Kornacki",
-    "elo": 1605.89,
-    "matches": 105,
-    "wins": 61,
-    "losses": 39,
-    "draws": 5
+    "player": "Ran Guo",
+    "elo": 1610.28,
+    "matches": 39,
+    "wins": 24,
+    "losses": 14,
+    "draws": 1
+  },
+  {
+    "player": "Phil Iwanow",
+    "elo": 1609.76,
+    "matches": 142,
+    "wins": 63,
+    "losses": 66,
+    "draws": 13
+  },
+  {
+    "player": "Nathan Choi",
+    "elo": 1603.13,
+    "matches": 147,
+    "wins": 91,
+    "losses": 49,
+    "draws": 7
+  },
+  {
+    "player": "Becca Blackwood",
+    "elo": 1601.44,
+    "matches": 89,
+    "wins": 49,
+    "losses": 33,
+    "draws": 7
   },
   {
     "player": "Taylor Pratt",
@@ -70,30 +94,6 @@
     "wins": 10,
     "losses": 3,
     "draws": 2
-  },
-  {
-    "player": "Ran Guo",
-    "elo": 1579.11,
-    "matches": 35,
-    "wins": 21,
-    "losses": 13,
-    "draws": 1
-  },
-  {
-    "player": "Phil iwanow",
-    "elo": 1577.44,
-    "matches": 134,
-    "wins": 58,
-    "losses": 64,
-    "draws": 12
-  },
-  {
-    "player": "Nathan Choi",
-    "elo": 1570.58,
-    "matches": 139,
-    "wins": 86,
-    "losses": 46,
-    "draws": 7
   },
   {
     "player": "Isharah Considine",
@@ -112,12 +112,12 @@
     "draws": 1
   },
   {
-    "player": "Veronica Kirtley",
-    "elo": 1558.82,
-    "matches": 36,
-    "wins": 19,
-    "losses": 15,
-    "draws": 2
+    "player": "Amy Altman",
+    "elo": 1557.93,
+    "matches": 102,
+    "wins": 60,
+    "losses": 33,
+    "draws": 9
   },
   {
     "player": "Timofey Tylik",
@@ -144,12 +144,12 @@
     "draws": 15
   },
   {
-    "player": "Becca Blackwood",
-    "elo": 1547.33,
-    "matches": 85,
-    "wins": 46,
-    "losses": 33,
-    "draws": 6
+    "player": "Stan Kornacki",
+    "elo": 1541.14,
+    "matches": 108,
+    "wins": 61,
+    "losses": 42,
+    "draws": 5
   },
   {
     "player": "Hex Dowd",
@@ -168,11 +168,19 @@
     "draws": 1
   },
   {
-    "player": "Amy Altman",
-    "elo": 1518.78,
-    "matches": 98,
-    "wins": 57,
-    "losses": 32,
+    "player": "Veronica Kirtley",
+    "elo": 1517.11,
+    "matches": 38,
+    "wins": 19,
+    "losses": 17,
+    "draws": 2
+  },
+  {
+    "player": "Mike Adams",
+    "elo": 1512.17,
+    "matches": 126,
+    "wins": 53,
+    "losses": 64,
     "draws": 9
   },
   {
@@ -296,14 +304,6 @@
     "draws": 3
   },
   {
-    "player": "Mike Adams",
-    "elo": 1465.47,
-    "matches": 118,
-    "wins": 49,
-    "losses": 61,
-    "draws": 8
-  },
-  {
     "player": "Elias Medrano",
     "elo": 1464.79,
     "matches": 6,
@@ -333,6 +333,14 @@
     "matches": 36,
     "wins": 14,
     "losses": 21,
+    "draws": 1
+  },
+  {
+    "player": "Roopak Dasararaju",
+    "elo": 1455.76,
+    "matches": 22,
+    "wins": 8,
+    "losses": 13,
     "draws": 1
   },
   {
@@ -381,14 +389,6 @@
     "matches": 24,
     "wins": 8,
     "losses": 15,
-    "draws": 1
-  },
-  {
-    "player": "Roopak Dasararaju",
-    "elo": 1410.45,
-    "matches": 19,
-    "wins": 6,
-    "losses": 12,
     "draws": 1
   },
   {

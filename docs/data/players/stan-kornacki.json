@@ -1,10 +1,10 @@
 {
   "player": "Stan Kornacki",
   "slug": "stan-kornacki",
-  "elo": 1605.89,
-  "matches_count": 105,
+  "elo": 1541.14,
+  "matches_count": 108,
   "wins": 61,
-  "losses": 39,
+  "losses": 42,
   "draws": 5,
   "matches": [
     {
@@ -371,7 +371,7 @@
       "week": "26-03-20",
       "week_index": 6,
       "round": 5,
-      "opponent": "Phil iwanow",
+      "opponent": "Phil Iwanow",
       "result": "W",
       "score": 1.0,
       "elo_before": 1539.7799,
@@ -623,7 +623,7 @@
       "week": "26-05-22",
       "week_index": 14,
       "round": 1,
-      "opponent": "Phil iwanow",
+      "opponent": "Phil Iwanow",
       "result": "W",
       "score": 1.0,
       "elo_before": 1607.4899,
@@ -1172,7 +1172,7 @@
       "week": "26-10-02",
       "week_index": 32,
       "round": 3,
-      "opponent": "Phil iwanow",
+      "opponent": "Phil Iwanow",
       "result": "L",
       "score": 0.0,
       "elo_before": 1572.5936,
@@ -1256,7 +1256,7 @@
       "week": "26-11-20",
       "week_index": 36,
       "round": 1,
-      "opponent": "Phil iwanow",
+      "opponent": "Phil Iwanow",
       "result": "W",
       "score": 1.0,
       "elo_before": 1574.39,
@@ -1298,6 +1298,42 @@
       "elo_before": 1587.7018,
       "elo_after": 1605.885,
       "opp_elo": 1572.7564,
+      "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 1,
+      "opponent": "Anthony Wilkinson",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1605.885,
+      "elo_after": 1587.4633,
+      "opp_elo": 1616.4622,
+      "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 2,
+      "opponent": "Ran Guo",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1587.4633,
+      "elo_after": 1568.7172,
+      "opp_elo": 1592.1074,
+      "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 3,
+      "opponent": "Roopak Dasararaju",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1568.7172,
+      "elo_after": 1541.1377,
+      "opp_elo": 1399.636,
       "is_bye": false
     }
   ]

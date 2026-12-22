@@ -1,10 +1,10 @@
 {
   "player": "Ran Guo",
   "slug": "ran-guo",
-  "elo": 1579.11,
-  "matches_count": 35,
-  "wins": 21,
-  "losses": 13,
+  "elo": 1610.28,
+  "matches_count": 39,
+  "wins": 24,
+  "losses": 14,
   "draws": 1,
   "matches": [
     {
@@ -215,7 +215,7 @@
       "week": "26-05-22",
       "week_index": 14,
       "round": 2,
-      "opponent": "Phil iwanow",
+      "opponent": "Phil Iwanow",
       "result": "W",
       "score": 1.0,
       "elo_before": 1621.129,
@@ -406,7 +406,7 @@
       "week": "26-06-26",
       "week_index": 19,
       "round": 3,
-      "opponent": "Phil iwanow",
+      "opponent": "Phil Iwanow",
       "result": "W",
       "score": 1.0,
       "elo_before": 1566.5023,
@@ -436,6 +436,54 @@
       "elo_before": 1556.0537,
       "elo_after": 1579.1092,
       "opp_elo": 1631.3707,
+      "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 1,
+      "opponent": "Mike Adams",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1579.1092,
+      "elo_after": 1592.1074,
+      "opp_elo": 1465.4748,
+      "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 2,
+      "opponent": "Stan Kornacki",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1592.1074,
+      "elo_after": 1610.8534,
+      "opp_elo": 1587.4633,
+      "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 3,
+      "opponent": "Phil Iwanow",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1610.8534,
+      "elo_after": 1592.0068,
+      "opp_elo": 1613.6582,
+      "is_bye": false
+    },
+    {
+      "week": "26-11-27",
+      "week_index": 37,
+      "round": 4,
+      "opponent": "Nathan Choi",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1592.0068,
+      "elo_after": 1610.2821,
+      "opp_elo": 1578.7487,
       "is_bye": false
     }
   ]
