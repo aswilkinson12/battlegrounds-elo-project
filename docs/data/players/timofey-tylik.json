@@ -1,11 +1,11 @@
 {
   "player": "Timofey Tylik",
   "slug": "timofey-tylik",
-  "elo": 1557.85,
-  "matches_count": 24,
-  "wins": 13,
-  "losses": 8,
-  "draws": 3,
+  "elo": 1588.83,
+  "matches_count": 29,
+  "wins": 16,
+  "losses": 9,
+  "draws": 4,
   "matches": [
     {
       "week": "26-02-27",
@@ -293,6 +293,66 @@
       "elo_before": 1557.8543,
       "elo_after": 1557.8543,
       "opp_elo": 1708.4066,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 1,
+      "opponent": "Evan Hamlin",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1557.8543,
+      "elo_after": 1573.7194,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 2,
+      "opponent": "Brian Kennes",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1573.7194,
+      "elo_after": 1588.7473,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 3,
+      "opponent": "Phil Iwanow",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1588.7473,
+      "elo_after": 1611.6467,
+      "opp_elo": 1661.0783,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 4,
+      "opponent": "Veronica Kirtley",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1611.6467,
+      "elo_after": 1588.8327,
+      "opp_elo": 1540.9427,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 5,
+      "opponent": "Mike Laing",
+      "result": "ID",
+      "score": 0.5,
+      "elo_before": 1588.8327,
+      "elo_after": 1588.8327,
+      "opp_elo": 1570.7271,
       "is_bye": false
     }
   ]

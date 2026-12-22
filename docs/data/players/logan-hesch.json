@@ -1,10 +1,10 @@
 {
   "player": "Logan Hesch",
   "slug": "logan-hesch",
-  "elo": 1633.64,
-  "matches_count": 98,
-  "wins": 57,
-  "losses": 34,
+  "elo": 1558.2,
+  "matches_count": 106,
+  "wins": 60,
+  "losses": 39,
   "draws": 7,
   "matches": [
     {
@@ -1192,6 +1192,113 @@
       "elo_before": 1656.7719,
       "elo_after": 1633.6406,
       "opp_elo": 1580.0008,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 1,
+      "opponent": "Dylan Shanes",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1633.6406,
+      "elo_after": 1645.6726,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 2,
+      "opponent": "[REDACTED] [REDACTED]",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1645.6726,
+      "elo_after": 1619.1424,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 3,
+      "opponent": "Brian Kennes",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1619.1424,
+      "elo_after": 1593.8709,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 4,
+      "opponent": "Stan Kornacki",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1593.8709,
+      "elo_after": 1609.206,
+      "opp_elo": 1526.0052,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 5,
+      "opponent": "Sean Marks",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1609.206,
+      "elo_after": 1584.4232,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 1,
+      "opponent": "Nathan Choi",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1584.4232,
+      "elo_after": 1566.1561,
+      "opp_elo": 1597.832,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 2,
+      "opponent": "Bye",
+      "result": "BYE",
+      "is_bye": true,
+      "elo_before": 1566.1561,
+      "elo_after": 1566.1561,
+      "opp_elo": null
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 3,
+      "opponent": "Tom Kessler",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1566.1561,
+      "elo_after": 1581.5813,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 4,
+      "opponent": "Brian Kennes",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1581.5813,
+      "elo_after": 1558.2002,
+      "opp_elo": 1500.0,
       "is_bye": false
     }
   ]

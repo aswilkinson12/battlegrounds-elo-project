@@ -1,10 +1,10 @@
 {
   "player": "Stan Kornacki",
   "slug": "stan-kornacki",
-  "elo": 1541.14,
-  "matches_count": 108,
-  "wins": 61,
-  "losses": 42,
+  "elo": 1529.09,
+  "matches_count": 113,
+  "wins": 63,
+  "losses": 45,
   "draws": 5,
   "matches": [
     {
@@ -1334,6 +1334,66 @@
       "elo_before": 1568.7172,
       "elo_after": 1541.1377,
       "opp_elo": 1399.636,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 1,
+      "opponent": "Amy Altman",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1541.1377,
+      "elo_after": 1523.0552,
+      "opp_elo": 1557.9284,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 2,
+      "opponent": "Tom Kessler",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1523.0552,
+      "elo_after": 1502.7962,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 3,
+      "opponent": "Kenton Najdzien",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1502.7962,
+      "elo_after": 1526.0052,
+      "opp_elo": 1581.0594,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 4,
+      "opponent": "Logan Hesch",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1526.0052,
+      "elo_after": 1510.67,
+      "opp_elo": 1593.8709,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 5,
+      "opponent": "Devon O’Donnell",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1510.67,
+      "elo_after": 1529.0867,
+      "opp_elo": 1500.0,
       "is_bye": false
     }
   ]

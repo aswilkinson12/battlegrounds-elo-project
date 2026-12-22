@@ -1,10 +1,10 @@
 {
   "player": "Bradley Skubic",
   "slug": "bradley-skubic",
-  "elo": 1554.57,
-  "matches_count": 110,
-  "wins": 58,
-  "losses": 37,
+  "elo": 1534.73,
+  "matches_count": 119,
+  "wins": 62,
+  "losses": 42,
   "draws": 15,
   "matches": [
     {
@@ -1325,6 +1325,125 @@
       "elo_before": 1572.7564,
       "elo_after": 1554.5732,
       "opp_elo": 1587.7018,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 1,
+      "opponent": "Mike Adams",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1554.5732,
+      "elo_after": 1571.2659,
+      "opp_elo": 1512.1724,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 2,
+      "opponent": "Nathan Cormier",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1571.2659,
+      "elo_after": 1548.1577,
+      "opp_elo": 1494.9377,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 3,
+      "opponent": "Sean Marks",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1548.1577,
+      "elo_after": 1526.5408,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 4,
+      "opponent": "Eve Spainhower",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1526.5408,
+      "elo_after": 1544.0922,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 5,
+      "opponent": "Nathan Choi",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1544.0922,
+      "elo_after": 1527.094,
+      "opp_elo": 1580.8338,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 1,
+      "opponent": "Bye",
+      "result": "BYE",
+      "is_bye": true,
+      "elo_before": 1527.094,
+      "elo_after": 1527.094,
+      "opp_elo": null
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 2,
+      "opponent": "Phil Iwanow",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1527.094,
+      "elo_after": 1514.4736,
+      "opp_elo": 1648.4579,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 3,
+      "opponent": "Nathan Choi",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1514.4736,
+      "elo_after": 1537.6921,
+      "opp_elo": 1592.919,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 4,
+      "opponent": "Dylan Shanes",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1537.6921,
+      "elo_after": 1516.6389,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 5,
+      "opponent": "Devon O’Donnell",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1516.6389,
+      "elo_after": 1534.7296,
+      "opp_elo": 1500.0,
       "is_bye": false
     }
   ]

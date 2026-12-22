@@ -1,10 +1,10 @@
 {
   "player": "Kenton Najdzien",
   "slug": "kenton-najdzien",
-  "elo": 1625.53,
-  "matches_count": 83,
+  "elo": 1557.85,
+  "matches_count": 86,
   "wins": 52,
-  "losses": 26,
+  "losses": 29,
   "draws": 5,
   "matches": [
     {
@@ -1001,6 +1001,42 @@
       "elo_before": 1652.364,
       "elo_after": 1625.5278,
       "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 1,
+      "opponent": "Phil Iwanow",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1625.5278,
+      "elo_after": 1605.6661,
+      "opp_elo": 1609.7605,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 2,
+      "opponent": "Dylan Shanes",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1605.6661,
+      "elo_after": 1581.0594,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 3,
+      "opponent": "Stan Kornacki",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1581.0594,
+      "elo_after": 1557.8504,
+      "opp_elo": 1502.7962,
       "is_bye": false
     }
   ]

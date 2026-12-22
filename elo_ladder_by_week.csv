@@ -38,6 +38,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Amber Cronin,1433.57,51,18,32,1,0.0
 26-11-27,Amber Cronin,1433.57,51,18,32,1,0.0
 26-12-04,Amber Cronin,1433.57,51,18,32,1,0.0
+26-12-11,Amber Cronin,1433.57,51,18,32,1,0.0
+26-12-18,Amber Cronin,1433.57,51,18,32,1,0.0
 25-12-6_brainstormin_charity_tournament,Amy Altman,1528.68,6,4,2,0,0.0
 26-02-13,Amy Altman,1541.85,11,7,4,0,13.16
 26-02-20,Amy Altman,1565.26,15,10,5,0,23.41
@@ -77,6 +79,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Amy Altman,1532.26,89,57,32,0,-47.5
 26-11-27,Amy Altman,1532.26,89,57,32,0,0.0
 26-12-04,Amy Altman,1563.35,93,60,33,0,31.09
+26-12-11,Amy Altman,1628.47,97,64,33,0,65.12
+26-12-18,Amy Altman,1576.48,100,64,36,0,-51.98
 25-12-6_brainstormin_charity_tournament,Andrew Gallien,1500.0,0,0,0,0,0.0
 26-02-13,Andrew Gallien,1500.0,0,0,0,0,0.0
 26-02-20,Andrew Gallien,1500.0,0,0,0,0,0.0
@@ -116,6 +120,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Andrew Gallien,1414.52,29,11,18,0,0.0
 26-11-27,Andrew Gallien,1414.52,29,11,18,0,0.0
 26-12-04,Andrew Gallien,1414.52,29,11,18,0,0.0
+26-12-11,Andrew Gallien,1414.52,29,11,18,0,0.0
+26-12-18,Andrew Gallien,1414.52,29,11,18,0,0.0
 25-12-6_brainstormin_charity_tournament,Andy Perez,1500.0,0,0,0,0,0.0
 26-02-13,Andy Perez,1500.0,0,0,0,0,0.0
 26-02-20,Andy Perez,1500.0,0,0,0,0,0.0
@@ -155,6 +161,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Andy Perez,1467.2,15,5,8,2,0.0
 26-11-27,Andy Perez,1467.2,15,5,8,2,0.0
 26-12-04,Andy Perez,1467.2,15,5,8,2,0.0
+26-12-11,Andy Perez,1467.2,15,5,8,2,0.0
+26-12-18,Andy Perez,1467.2,15,5,8,2,0.0
 25-12-6_brainstormin_charity_tournament,Anthony Wilkinson,1529.68,6,4,2,0,0.0
 26-02-13,Anthony Wilkinson,1586.06,11,8,2,1,56.38
 26-02-20,Anthony Wilkinson,1616.62,16,12,3,1,30.55
@@ -194,6 +202,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Anthony Wilkinson,1611.35,146,88,54,4,0.0
 26-11-27,Anthony Wilkinson,1590.36,150,90,56,4,-20.99
 26-12-04,Anthony Wilkinson,1612.99,154,93,57,4,22.62
+26-12-11,Anthony Wilkinson,1618.16,159,96,59,4,5.18
+26-12-18,Anthony Wilkinson,1618.11,164,99,61,4,-0.05
 25-12-6_brainstormin_charity_tournament,Austin Wolf,1499.19,6,3,3,0,0.0
 26-02-13,Austin Wolf,1499.19,6,3,3,0,0.0
 26-02-20,Austin Wolf,1499.19,6,3,3,0,0.0
@@ -233,6 +243,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Austin Wolf,1499.19,6,3,3,0,0.0
 26-11-27,Austin Wolf,1499.19,6,3,3,0,0.0
 26-12-04,Austin Wolf,1499.19,6,3,3,0,0.0
+26-12-11,Austin Wolf,1499.19,6,3,3,0,0.0
+26-12-18,Austin Wolf,1499.19,6,3,3,0,0.0
 25-12-6_brainstormin_charity_tournament,Autumn Rossa,1500.0,0,0,0,0,0.0
 26-02-13,Autumn Rossa,1500.0,0,0,0,0,0.0
 26-02-20,Autumn Rossa,1500.0,0,0,0,0,0.0
@@ -272,6 +284,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Autumn Rossa,1624.14,42,26,14,2,0.0
 26-11-27,Autumn Rossa,1624.14,42,26,14,2,0.0
 26-12-04,Autumn Rossa,1624.14,42,26,14,2,0.0
+26-12-11,Autumn Rossa,1624.14,42,26,14,2,0.0
+26-12-18,Autumn Rossa,1624.14,42,26,14,2,0.0
 25-12-6_brainstormin_charity_tournament,Bailey Sarkis,1500.0,0,0,0,0,0.0
 26-02-13,Bailey Sarkis,1500.0,0,0,0,0,0.0
 26-02-20,Bailey Sarkis,1500.0,0,0,0,0,0.0
@@ -311,6 +325,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Bailey Sarkis,1553.25,11,7,4,0,0.0
 26-11-27,Bailey Sarkis,1553.25,11,7,4,0,0.0
 26-12-04,Bailey Sarkis,1553.25,11,7,4,0,0.0
+26-12-11,Bailey Sarkis,1553.25,11,7,4,0,0.0
+26-12-18,Bailey Sarkis,1553.25,11,7,4,0,0.0
 25-12-6_brainstormin_charity_tournament,Becca Blackwood,1527.12,6,4,2,0,0.0
 26-02-13,Becca Blackwood,1492.34,10,5,5,0,-34.78
 26-02-20,Becca Blackwood,1528.55,14,8,6,0,36.21
@@ -350,6 +366,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Becca Blackwood,1549.34,81,46,33,2,-42.86
 26-11-27,Becca Blackwood,1549.34,81,46,33,2,0.0
 26-12-04,Becca Blackwood,1592.28,84,49,33,2,42.93
+26-12-11,Becca Blackwood,1592.28,84,49,33,2,0.0
+26-12-18,Becca Blackwood,1569.16,87,50,35,2,-23.11
 25-12-6_brainstormin_charity_tournament,Bradley Skubic,1563.9,4,4,0,0,0.0
 26-02-13,Bradley Skubic,1563.9,4,4,0,0,0.0
 26-02-20,Bradley Skubic,1563.9,4,4,0,0,0.0
@@ -389,6 +407,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Bradley Skubic,1547.29,103,58,37,8,-4.2
 26-11-27,Bradley Skubic,1547.29,103,58,37,8,0.0
 26-12-04,Bradley Skubic,1547.29,103,58,37,8,0.0
+26-12-11,Bradley Skubic,1524.8,108,60,40,8,-22.49
+26-12-18,Bradley Skubic,1529.65,112,62,42,8,4.85
 25-12-6_brainstormin_charity_tournament,Dani Masom,1501.44,6,3,3,0,0.0
 26-02-13,Dani Masom,1488.91,11,5,6,0,-12.53
 26-02-20,Dani Masom,1495.33,15,7,8,0,6.42
@@ -428,6 +448,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Dani Masom,1462.56,93,44,47,2,0.0
 26-11-27,Dani Masom,1462.56,93,44,47,2,0.0
 26-12-04,Dani Masom,1462.56,93,44,47,2,0.0
+26-12-11,Dani Masom,1462.56,93,44,47,2,0.0
+26-12-18,Dani Masom,1462.56,93,44,47,2,0.0
 25-12-6_brainstormin_charity_tournament,Daniel Hernandez,1500.61,6,3,3,0,0.0
 26-02-13,Daniel Hernandez,1455.86,9,3,6,0,-44.74
 26-02-20,Daniel Hernandez,1455.86,9,3,6,0,0.0
@@ -467,6 +489,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Daniel Hernandez,1332.5,84,23,60,1,0.0
 26-11-27,Daniel Hernandez,1332.5,84,23,60,1,0.0
 26-12-04,Daniel Hernandez,1332.5,84,23,60,1,0.0
+26-12-11,Daniel Hernandez,1332.5,84,23,60,1,0.0
+26-12-18,Daniel Hernandez,1332.5,84,23,60,1,0.0
 25-12-6_brainstormin_charity_tournament,David Van Hise,1484.8,5,2,3,0,0.0
 26-02-13,David Van Hise,1537.03,10,6,4,0,52.23
 26-02-20,David Van Hise,1582.08,15,10,5,0,45.06
@@ -506,6 +530,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,David Van Hise,1649.79,59,41,18,0,0.0
 26-11-27,David Van Hise,1649.79,59,41,18,0,0.0
 26-12-04,David Van Hise,1649.79,59,41,18,0,0.0
+26-12-11,David Van Hise,1649.79,59,41,18,0,0.0
+26-12-18,David Van Hise,1649.79,59,41,18,0,0.0
 25-12-6_brainstormin_charity_tournament,Elias Medrano,1470.02,6,2,4,0,0.0
 26-02-13,Elias Medrano,1470.02,6,2,4,0,0.0
 26-02-20,Elias Medrano,1470.02,6,2,4,0,0.0
@@ -545,6 +571,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Elias Medrano,1470.02,6,2,4,0,0.0
 26-11-27,Elias Medrano,1470.02,6,2,4,0,0.0
 26-12-04,Elias Medrano,1470.02,6,2,4,0,0.0
+26-12-11,Elias Medrano,1470.02,6,2,4,0,0.0
+26-12-18,Elias Medrano,1470.02,6,2,4,0,0.0
 25-12-6_brainstormin_charity_tournament,Ethan Ford,1500.0,0,0,0,0,0.0
 26-02-13,Ethan Ford,1500.0,0,0,0,0,0.0
 26-02-20,Ethan Ford,1500.0,0,0,0,0,0.0
@@ -584,6 +612,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Ethan Ford,1547.37,5,4,1,0,0.0
 26-11-27,Ethan Ford,1547.37,5,4,1,0,0.0
 26-12-04,Ethan Ford,1547.37,5,4,1,0,0.0
+26-12-11,Ethan Ford,1547.37,5,4,1,0,0.0
+26-12-18,Ethan Ford,1547.37,5,4,1,0,0.0
 25-12-6_brainstormin_charity_tournament,Evan Johnstone,1502.04,6,3,3,0,0.0
 26-02-13,Evan Johnstone,1482.5,11,5,6,0,-19.54
 26-02-20,Evan Johnstone,1437.8,16,6,10,0,-44.7
@@ -623,6 +653,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Evan Johnstone,1460.37,36,14,21,1,0.0
 26-11-27,Evan Johnstone,1460.37,36,14,21,1,0.0
 26-12-04,Evan Johnstone,1460.37,36,14,21,1,0.0
+26-12-11,Evan Johnstone,1460.37,36,14,21,1,0.0
+26-12-18,Evan Johnstone,1460.37,36,14,21,1,0.0
 25-12-6_brainstormin_charity_tournament,Gina Millott,1502.1,6,3,3,0,0.0
 26-02-13,Gina Millott,1502.1,6,3,3,0,0.0
 26-02-20,Gina Millott,1490.27,11,5,6,0,-11.83
@@ -662,6 +694,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Gina Millott,1405.36,45,16,28,1,0.0
 26-11-27,Gina Millott,1405.36,45,16,28,1,0.0
 26-12-04,Gina Millott,1405.36,45,16,28,1,0.0
+26-12-11,Gina Millott,1405.36,45,16,28,1,0.0
+26-12-18,Gina Millott,1405.36,45,16,28,1,0.0
 25-12-6_brainstormin_charity_tournament,Graham Bateman,1513.99,6,3,2,1,0.0
 26-02-13,Graham Bateman,1513.99,6,3,2,1,0.0
 26-02-20,Graham Bateman,1513.99,6,3,2,1,0.0
@@ -701,6 +735,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Graham Bateman,1482.57,15,6,8,1,0.0
 26-11-27,Graham Bateman,1482.57,15,6,8,1,0.0
 26-12-04,Graham Bateman,1482.57,15,6,8,1,0.0
+26-12-11,Graham Bateman,1482.57,15,6,8,1,0.0
+26-12-18,Graham Bateman,1482.57,15,6,8,1,0.0
 25-12-6_brainstormin_charity_tournament,Hex Dowd,1501.53,6,3,3,0,0.0
 26-02-13,Hex Dowd,1455.98,11,4,7,0,-45.55
 26-02-20,Hex Dowd,1438.07,15,5,10,0,-17.91
@@ -740,6 +776,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Hex Dowd,1516.77,98,44,53,1,0.0
 26-11-27,Hex Dowd,1516.77,98,44,53,1,0.0
 26-12-04,Hex Dowd,1516.77,98,44,53,1,0.0
+26-12-11,Hex Dowd,1516.77,98,44,53,1,0.0
+26-12-18,Hex Dowd,1516.77,98,44,53,1,0.0
 25-12-6_brainstormin_charity_tournament,Isharah Considine,1499.94,6,3,3,0,0.0
 26-02-13,Isharah Considine,1518.92,11,6,5,0,18.98
 26-02-20,Isharah Considine,1518.92,11,6,5,0,0.0
@@ -779,6 +817,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Isharah Considine,1560.88,41,22,19,0,0.0
 26-11-27,Isharah Considine,1560.88,41,22,19,0,0.0
 26-12-04,Isharah Considine,1560.88,41,22,19,0,0.0
+26-12-11,Isharah Considine,1560.88,41,22,19,0,0.0
+26-12-18,Isharah Considine,1580.24,45,25,20,0,19.36
 25-12-6_brainstormin_charity_tournament,Jack Henry,1499.87,6,3,3,0,0.0
 26-02-13,Jack Henry,1454.09,11,4,7,0,-45.78
 26-02-20,Jack Henry,1454.09,11,4,7,0,0.0
@@ -818,6 +858,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Jack Henry,1399.28,81,29,50,2,0.0
 26-11-27,Jack Henry,1399.28,81,29,50,2,0.0
 26-12-04,Jack Henry,1399.28,81,29,50,2,0.0
+26-12-11,Jack Henry,1395.75,85,30,53,2,-3.53
+26-12-18,Jack Henry,1385.94,89,31,56,2,-9.81
 25-12-6_brainstormin_charity_tournament,James Blanchfield,1500.0,0,0,0,0,0.0
 26-02-13,James Blanchfield,1500.0,0,0,0,0,0.0
 26-02-20,James Blanchfield,1500.0,0,0,0,0,0.0
@@ -857,6 +899,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,James Blanchfield,1500.0,0,0,0,0,0.0
 26-11-27,James Blanchfield,1500.0,0,0,0,0,0.0
 26-12-04,James Blanchfield,1500.0,0,0,0,0,0.0
+26-12-11,James Blanchfield,1500.0,0,0,0,0,0.0
+26-12-18,James Blanchfield,1500.0,0,0,0,0,0.0
 25-12-6_brainstormin_charity_tournament,Jarrod Haase,1467.36,6,2,4,0,0.0
 26-02-13,Jarrod Haase,1444.85,10,3,7,0,-22.51
 26-02-20,Jarrod Haase,1413.85,14,3,10,1,-31.0
@@ -896,6 +940,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Jarrod Haase,1343.08,76,21,52,3,0.0
 26-11-27,Jarrod Haase,1343.08,76,21,52,3,0.0
 26-12-04,Jarrod Haase,1343.08,76,21,52,3,0.0
+26-12-11,Jarrod Haase,1343.08,76,21,52,3,0.0
+26-12-18,Jarrod Haase,1343.08,76,21,52,3,0.0
 25-12-6_brainstormin_charity_tournament,Jeffrey Silver,1500.0,0,0,0,0,0.0
 26-02-13,Jeffrey Silver,1500.0,0,0,0,0,0.0
 26-02-20,Jeffrey Silver,1500.0,0,0,0,0,0.0
@@ -935,6 +981,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Jeffrey Silver,1440.72,16,6,10,0,0.0
 26-11-27,Jeffrey Silver,1440.72,16,6,10,0,0.0
 26-12-04,Jeffrey Silver,1440.72,16,6,10,0,0.0
+26-12-11,Jeffrey Silver,1440.72,16,6,10,0,0.0
+26-12-18,Jeffrey Silver,1440.72,16,6,10,0,0.0
 25-12-6_brainstormin_charity_tournament,Joel Brook,1531.3,6,4,2,0,0.0
 26-02-13,Joel Brook,1531.3,6,4,2,0,0.0
 26-02-20,Joel Brook,1531.3,6,4,2,0,0.0
@@ -974,6 +1022,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Joel Brook,1493.59,8,4,4,0,0.0
 26-11-27,Joel Brook,1493.59,8,4,4,0,0.0
 26-12-04,Joel Brook,1493.59,8,4,4,0,0.0
+26-12-11,Joel Brook,1493.59,8,4,4,0,0.0
+26-12-18,Joel Brook,1493.59,8,4,4,0,0.0
 25-12-6_brainstormin_charity_tournament,John Larochelle,1482.6,6,2,3,1,0.0
 26-02-13,John Larochelle,1514.93,10,5,4,1,32.34
 26-02-20,John Larochelle,1514.93,10,5,4,1,0.0
@@ -1013,6 +1063,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,John Larochelle,1475.34,23,10,12,1,0.0
 26-11-27,John Larochelle,1475.34,23,10,12,1,0.0
 26-12-04,John Larochelle,1475.34,23,10,12,1,0.0
+26-12-11,John Larochelle,1475.34,23,10,12,1,0.0
+26-12-18,John Larochelle,1475.34,23,10,12,1,0.0
 25-12-6_brainstormin_charity_tournament,Jonathan Ma,1500.0,0,0,0,0,0.0
 26-02-13,Jonathan Ma,1500.0,0,0,0,0,0.0
 26-02-20,Jonathan Ma,1500.0,0,0,0,0,0.0
@@ -1052,6 +1104,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Jonathan Ma,1500.0,0,0,0,0,0.0
 26-11-27,Jonathan Ma,1500.0,0,0,0,0,0.0
 26-12-04,Jonathan Ma,1500.0,0,0,0,0,0.0
+26-12-11,Jonathan Ma,1500.0,0,0,0,0,0.0
+26-12-18,Jonathan Ma,1500.0,0,0,0,0,0.0
 25-12-6_brainstormin_charity_tournament,Joseph Chung,1454.94,5,1,4,0,0.0
 26-02-13,Joseph Chung,1454.94,5,1,4,0,0.0
 26-02-20,Joseph Chung,1454.94,5,1,4,0,0.0
@@ -1091,6 +1145,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Joseph Chung,1458.68,32,12,20,0,0.0
 26-11-27,Joseph Chung,1458.68,32,12,20,0,0.0
 26-12-04,Joseph Chung,1458.68,32,12,20,0,0.0
+26-12-11,Joseph Chung,1458.68,32,12,20,0,0.0
+26-12-18,Joseph Chung,1458.68,32,12,20,0,0.0
 25-12-6_brainstormin_charity_tournament,Kenton Najdzien,1500.0,0,0,0,0,0.0
 26-02-13,Kenton Najdzien,1517.05,5,3,2,0,17.05
 26-02-20,Kenton Najdzien,1517.05,5,3,2,0,0.0
@@ -1130,6 +1186,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Kenton Najdzien,1695.49,76,52,23,1,0.0
 26-11-27,Kenton Najdzien,1695.49,76,52,23,1,0.0
 26-12-04,Kenton Najdzien,1628.23,79,52,26,1,-67.26
+26-12-11,Kenton Najdzien,1568.64,82,52,29,1,-59.59
+26-12-18,Kenton Najdzien,1568.64,82,52,29,1,0.0
 25-12-6_brainstormin_charity_tournament,Kevin Thanakit,1500.0,0,0,0,0,0.0
 26-02-13,Kevin Thanakit,1500.0,0,0,0,0,0.0
 26-02-20,Kevin Thanakit,1500.0,0,0,0,0,0.0
@@ -1169,6 +1227,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Kevin Thanakit,1603.31,10,8,2,0,0.0
 26-11-27,Kevin Thanakit,1603.31,10,8,2,0,0.0
 26-12-04,Kevin Thanakit,1603.31,10,8,2,0,0.0
+26-12-11,Kevin Thanakit,1603.31,10,8,2,0,0.0
+26-12-18,Kevin Thanakit,1603.31,10,8,2,0,0.0
 25-12-6_brainstormin_charity_tournament,Logan Hesch,1500.58,6,3,3,0,0.0
 26-02-13,Logan Hesch,1500.58,6,3,3,0,0.0
 26-02-20,Logan Hesch,1500.58,6,3,3,0,0.0
@@ -1208,6 +1268,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Logan Hesch,1649.52,89,55,32,2,30.2
 26-11-27,Logan Hesch,1649.52,89,55,32,2,0.0
 26-12-04,Logan Hesch,1630.26,93,57,34,2,-19.26
+26-12-11,Logan Hesch,1589.13,98,59,37,2,-41.13
+26-12-18,Logan Hesch,1566.09,101,60,39,2,-23.04
 25-12-6_brainstormin_charity_tournament,Lucas Yang,1500.0,0,0,0,0,0.0
 26-02-13,Lucas Yang,1500.0,0,0,0,0,0.0
 26-02-20,Lucas Yang,1500.0,0,0,0,0,0.0
@@ -1247,6 +1309,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Lucas Yang,1500.0,0,0,0,0,0.0
 26-11-27,Lucas Yang,1500.0,0,0,0,0,0.0
 26-12-04,Lucas Yang,1500.0,0,0,0,0,0.0
+26-12-11,Lucas Yang,1500.0,0,0,0,0,0.0
+26-12-18,Lucas Yang,1500.0,0,0,0,0,0.0
 25-12-6_brainstormin_charity_tournament,Matt Rosenbloom,1470.07,6,2,4,0,0.0
 26-02-13,Matt Rosenbloom,1470.07,6,2,4,0,0.0
 26-02-20,Matt Rosenbloom,1470.07,6,2,4,0,0.0
@@ -1286,6 +1350,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Matt Rosenbloom,1491.75,11,5,6,0,0.0
 26-11-27,Matt Rosenbloom,1491.75,11,5,6,0,0.0
 26-12-04,Matt Rosenbloom,1491.75,11,5,6,0,0.0
+26-12-11,Matt Rosenbloom,1491.75,11,5,6,0,0.0
+26-12-18,Matt Rosenbloom,1491.75,11,5,6,0,0.0
 25-12-6_brainstormin_charity_tournament,Mike Adams,1530.09,6,4,2,0,0.0
 26-02-13,Mike Adams,1558.31,10,7,3,0,28.23
 26-02-20,Mike Adams,1532.01,15,9,6,0,-26.3
@@ -1325,6 +1391,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Mike Adams,1462.07,115,49,61,5,-20.2
 26-11-27,Mike Adams,1494.08,118,51,62,5,32.0
 26-12-04,Mike Adams,1502.3,122,53,64,5,8.22
+26-12-11,Mike Adams,1539.74,126,56,65,5,37.44
+26-12-18,Mike Adams,1539.74,126,56,65,5,0.0
 25-12-6_brainstormin_charity_tournament,Mike Laing,1530.69,6,4,2,0,0.0
 26-02-13,Mike Laing,1558.95,10,7,3,0,28.26
 26-02-20,Mike Laing,1558.95,10,7,3,0,0.0
@@ -1364,6 +1432,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Mike Laing,1518.86,96,51,44,1,0.0
 26-11-27,Mike Laing,1518.86,96,51,44,1,0.0
 26-12-04,Mike Laing,1518.86,96,51,44,1,0.0
+26-12-11,Mike Laing,1518.86,96,51,44,1,0.0
+26-12-18,Mike Laing,1559.27,100,54,45,1,40.41
 25-12-6_brainstormin_charity_tournament,Milo Brown,1561.1,4,4,0,0,0.0
 26-02-13,Milo Brown,1580.76,9,7,1,1,19.66
 26-02-20,Milo Brown,1580.76,9,7,1,1,0.0
@@ -1403,6 +1473,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Milo Brown,1704.69,80,57,22,1,0.0
 26-11-27,Milo Brown,1704.69,80,57,22,1,0.0
 26-12-04,Milo Brown,1704.69,80,57,22,1,0.0
+26-12-11,Milo Brown,1652.81,85,59,25,1,-51.88
+26-12-18,Milo Brown,1601.59,89,60,28,1,-51.22
 25-12-6_brainstormin_charity_tournament,Nathan Choi,1529.14,6,4,2,0,0.0
 26-02-13,Nathan Choi,1553.23,11,7,3,1,24.09
 26-02-20,Nathan Choi,1553.23,11,7,3,1,0.0
@@ -1442,6 +1514,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Nathan Choi,1572.84,135,86,46,3,0.0
 26-11-27,Nathan Choi,1561.43,139,88,48,3,-11.41
 26-12-04,Nathan Choi,1596.69,143,91,49,3,35.26
+26-12-11,Nathan Choi,1592.69,148,94,51,3,-4.0
+26-12-18,Nathan Choi,1550.5,152,95,54,3,-42.19
 25-12-6_brainstormin_charity_tournament,Nathan Cormier,1469.59,6,2,4,0,0.0
 26-02-13,Nathan Cormier,1469.59,6,2,4,0,0.0
 26-02-20,Nathan Cormier,1523.3,11,6,5,0,53.71
@@ -1481,6 +1555,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Nathan Cormier,1473.29,117,52,61,4,10.0
 26-11-27,Nathan Cormier,1473.29,117,52,61,4,0.0
 26-12-04,Nathan Cormier,1473.29,117,52,61,4,0.0
+26-12-11,Nathan Cormier,1493.15,122,55,63,4,19.86
+26-12-18,Nathan Cormier,1493.15,122,55,63,4,0.0
 25-12-6_brainstormin_charity_tournament,Pan Rasking,1500.0,0,0,0,0,0.0
 26-02-13,Pan Rasking,1531.88,4,3,1,0,31.88
 26-02-20,Pan Rasking,1531.88,4,3,1,0,0.0
@@ -1520,6 +1596,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Pan Rasking,1475.8,27,11,14,2,0.0
 26-11-27,Pan Rasking,1475.8,27,11,14,2,0.0
 26-12-04,Pan Rasking,1475.8,27,11,14,2,0.0
+26-12-11,Pan Rasking,1475.8,27,11,14,2,0.0
+26-12-18,Pan Rasking,1475.8,27,11,14,2,0.0
 25-12-6_brainstormin_charity_tournament,Patrick Brooks,1500.0,0,0,0,0,0.0
 26-02-13,Patrick Brooks,1500.0,0,0,0,0,0.0
 26-02-20,Patrick Brooks,1500.0,0,0,0,0,0.0
@@ -1559,6 +1637,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Patrick Brooks,1428.98,23,8,15,0,0.0
 26-11-27,Patrick Brooks,1428.98,23,8,15,0,0.0
 26-12-04,Patrick Brooks,1428.98,23,8,15,0,0.0
+26-12-11,Patrick Brooks,1428.98,23,8,15,0,0.0
+26-12-18,Patrick Brooks,1428.98,23,8,15,0,0.0
 25-12-6_brainstormin_charity_tournament,Phil Iwanow,1500.0,0,0,0,0,0.0
 26-02-13,Phil Iwanow,1500.0,0,0,0,0,0.0
 26-02-20,Phil Iwanow,1500.0,0,0,0,0,0.0
@@ -1598,6 +1678,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Phil Iwanow,1513.02,13,7,6,0,-36.15
 26-11-27,Phil Iwanow,1567.67,16,10,6,0,54.66
 26-12-04,Phil Iwanow,1558.83,20,12,8,0,-8.84
+26-12-11,Phil Iwanow,1589.85,24,15,9,0,31.02
+26-12-18,Phil Iwanow,1558.71,29,17,12,0,-31.14
 25-12-6_brainstormin_charity_tournament,Ran Guo,1533.98,6,4,2,0,0.0
 26-02-13,Ran Guo,1533.98,6,4,2,0,0.0
 26-02-20,Ran Guo,1533.98,6,4,2,0,0.0
@@ -1637,6 +1719,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Ran Guo,1576.78,34,21,13,0,0.0
 26-11-27,Ran Guo,1600.49,38,24,14,0,23.71
 26-12-04,Ran Guo,1600.49,38,24,14,0,0.0
+26-12-11,Ran Guo,1600.49,38,24,14,0,0.0
+26-12-18,Ran Guo,1639.61,41,27,14,0,39.13
 25-12-6_brainstormin_charity_tournament,Raul Bottrell-Rogers,1499.97,6,3,3,0,0.0
 26-02-13,Raul Bottrell-Rogers,1499.97,6,3,3,0,0.0
 26-02-20,Raul Bottrell-Rogers,1499.97,6,3,3,0,0.0
@@ -1676,6 +1760,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Raul Bottrell-Rogers,1495.05,43,20,23,0,0.0
 26-11-27,Raul Bottrell-Rogers,1495.05,43,20,23,0,0.0
 26-12-04,Raul Bottrell-Rogers,1495.05,43,20,23,0,0.0
+26-12-11,Raul Bottrell-Rogers,1495.05,43,20,23,0,0.0
+26-12-18,Raul Bottrell-Rogers,1495.05,43,20,23,0,0.0
 25-12-6_brainstormin_charity_tournament,Reya Truher,1500.0,6,3,3,0,0.0
 26-02-13,Reya Truher,1484.5,11,5,6,0,-15.5
 26-02-20,Reya Truher,1484.5,11,5,6,0,0.0
@@ -1715,6 +1801,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Reya Truher,1492.09,50,23,26,1,0.0
 26-11-27,Reya Truher,1492.09,50,23,26,1,0.0
 26-12-04,Reya Truher,1492.09,50,23,26,1,0.0
+26-12-11,Reya Truher,1492.09,50,23,26,1,0.0
+26-12-18,Reya Truher,1492.09,50,23,26,1,0.0
 25-12-6_brainstormin_charity_tournament,Robert Scannevin,1500.0,0,0,0,0,0.0
 26-02-13,Robert Scannevin,1500.0,0,0,0,0,0.0
 26-02-20,Robert Scannevin,1500.0,0,0,0,0,0.0
@@ -1754,6 +1842,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Robert Scannevin,1481.4,5,2,3,0,0.0
 26-11-27,Robert Scannevin,1481.4,5,2,3,0,0.0
 26-12-04,Robert Scannevin,1481.4,5,2,3,0,0.0
+26-12-11,Robert Scannevin,1481.4,5,2,3,0,0.0
+26-12-18,Robert Scannevin,1481.4,5,2,3,0,0.0
 25-12-6_brainstormin_charity_tournament,Roopak Dasararaju,1500.0,0,0,0,0,0.0
 26-02-13,Roopak Dasararaju,1500.0,0,0,0,0,0.0
 26-02-20,Roopak Dasararaju,1500.0,0,0,0,0,0.0
@@ -1793,6 +1883,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Roopak Dasararaju,1423.06,18,6,12,0,0.0
 26-11-27,Roopak Dasararaju,1459.63,21,8,13,0,36.57
 26-12-04,Roopak Dasararaju,1459.63,21,8,13,0,0.0
+26-12-11,Roopak Dasararaju,1459.63,21,8,13,0,0.0
+26-12-18,Roopak Dasararaju,1459.63,21,8,13,0,0.0
 25-12-6_brainstormin_charity_tournament,Ryan MacDonald,1562.44,6,5,1,0,0.0
 26-02-13,Ryan MacDonald,1507.79,9,5,4,0,-54.65
 26-02-20,Ryan MacDonald,1507.79,9,5,4,0,0.0
@@ -1832,6 +1924,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Ryan MacDonald,1449.74,29,13,16,0,0.0
 26-11-27,Ryan MacDonald,1449.74,29,13,16,0,0.0
 26-12-04,Ryan MacDonald,1449.74,29,13,16,0,0.0
+26-12-11,Ryan MacDonald,1449.74,29,13,16,0,0.0
+26-12-18,Ryan MacDonald,1449.74,29,13,16,0,0.0
 25-12-6_brainstormin_charity_tournament,Sam Feeley,1500.0,0,0,0,0,0.0
 26-02-13,Sam Feeley,1500.0,0,0,0,0,0.0
 26-02-20,Sam Feeley,1500.0,0,0,0,0,0.0
@@ -1871,6 +1965,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Sam Feeley,1500.69,18,9,9,0,0.0
 26-11-27,Sam Feeley,1500.69,18,9,9,0,0.0
 26-12-04,Sam Feeley,1500.69,18,9,9,0,0.0
+26-12-11,Sam Feeley,1500.69,18,9,9,0,0.0
+26-12-18,Sam Feeley,1500.69,18,9,9,0,0.0
 25-12-6_brainstormin_charity_tournament,Simon Kavanagh,1500.0,0,0,0,0,0.0
 26-02-13,Simon Kavanagh,1500.0,0,0,0,0,0.0
 26-02-20,Simon Kavanagh,1500.0,0,0,0,0,0.0
@@ -1910,6 +2006,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Simon Kavanagh,1487.39,5,2,3,0,0.0
 26-11-27,Simon Kavanagh,1487.39,5,2,3,0,0.0
 26-12-04,Simon Kavanagh,1487.39,5,2,3,0,0.0
+26-12-11,Simon Kavanagh,1487.39,5,2,3,0,0.0
+26-12-18,Simon Kavanagh,1487.39,5,2,3,0,0.0
 25-12-6_brainstormin_charity_tournament,Stan Kornacki,1561.8,4,4,0,0,0.0
 26-02-13,Stan Kornacki,1626.18,9,9,0,0,64.37
 26-02-20,Stan Kornacki,1595.04,14,11,2,1,-31.14
@@ -1949,6 +2047,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Stan Kornacki,1595.07,101,61,39,1,23.2
 26-11-27,Stan Kornacki,1541.65,104,61,42,1,-53.42
 26-12-04,Stan Kornacki,1541.65,104,61,42,1,0.0
+26-12-11,Stan Kornacki,1531.35,109,63,45,1,-10.3
+26-12-18,Stan Kornacki,1531.35,109,63,45,1,0.0
 25-12-6_brainstormin_charity_tournament,Stella Burfeind,1527.29,6,4,2,0,0.0
 26-02-13,Stella Burfeind,1505.63,11,6,5,0,-21.66
 26-02-20,Stella Burfeind,1468.79,15,7,8,0,-36.84
@@ -1988,6 +2088,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Stella Burfeind,1486.76,92,42,45,5,0.0
 26-11-27,Stella Burfeind,1486.76,92,42,45,5,0.0
 26-12-04,Stella Burfeind,1486.76,92,42,45,5,0.0
+26-12-11,Stella Burfeind,1486.76,92,42,45,5,0.0
+26-12-18,Stella Burfeind,1486.76,92,42,45,5,0.0
 25-12-6_brainstormin_charity_tournament,Taylor Pratt,1500.0,0,0,0,0,0.0
 26-02-13,Taylor Pratt,1500.0,0,0,0,0,0.0
 26-02-20,Taylor Pratt,1500.0,0,0,0,0,0.0
@@ -2027,6 +2129,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Taylor Pratt,1578.07,14,10,3,1,0.0
 26-11-27,Taylor Pratt,1578.07,14,10,3,1,0.0
 26-12-04,Taylor Pratt,1578.07,14,10,3,1,0.0
+26-12-11,Taylor Pratt,1578.07,14,10,3,1,0.0
+26-12-18,Taylor Pratt,1578.07,14,10,3,1,0.0
 25-12-6_brainstormin_charity_tournament,Terry Eleftherakis,1470.07,4,1,3,0,0.0
 26-02-13,Terry Eleftherakis,1493.04,9,4,5,0,22.97
 26-02-20,Terry Eleftherakis,1493.04,9,4,5,0,0.0
@@ -2066,6 +2170,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Terry Eleftherakis,1319.92,48,14,34,0,0.0
 26-11-27,Terry Eleftherakis,1319.92,48,14,34,0,0.0
 26-12-04,Terry Eleftherakis,1319.92,48,14,34,0,0.0
+26-12-11,Terry Eleftherakis,1319.92,48,14,34,0,0.0
+26-12-18,Terry Eleftherakis,1319.92,48,14,34,0,0.0
 25-12-6_brainstormin_charity_tournament,Timofey Tylik,1500.0,0,0,0,0,0.0
 26-02-13,Timofey Tylik,1500.0,0,0,0,0,0.0
 26-02-20,Timofey Tylik,1500.0,0,0,0,0,0.0
@@ -2105,6 +2211,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Timofey Tylik,1555.41,21,13,8,0,0.0
 26-11-27,Timofey Tylik,1555.41,21,13,8,0,0.0
 26-12-04,Timofey Tylik,1555.41,21,13,8,0,0.0
+26-12-11,Timofey Tylik,1555.41,21,13,8,0,0.0
+26-12-18,Timofey Tylik,1580.33,25,16,9,0,24.92
 25-12-6_brainstormin_charity_tournament,Veronica Kirtley,1531.3,6,4,2,0,0.0
 26-02-13,Veronica Kirtley,1496.15,11,5,5,1,-35.15
 26-02-20,Veronica Kirtley,1496.15,11,5,5,1,0.0
@@ -2144,6 +2252,8 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Veronica Kirtley,1552.91,36,19,15,2,0.0
 26-11-27,Veronica Kirtley,1515.29,38,19,17,2,-37.62
 26-12-04,Veronica Kirtley,1515.29,38,19,17,2,0.0
+26-12-11,Veronica Kirtley,1515.29,38,19,17,2,0.0
+26-12-18,Veronica Kirtley,1554.1,42,22,18,2,38.8
 25-12-6_brainstormin_charity_tournament,Winston Wong,1500.0,0,0,0,0,0.0
 26-02-13,Winston Wong,1500.0,0,0,0,0,0.0
 26-02-20,Winston Wong,1500.0,0,0,0,0,0.0
@@ -2183,3 +2293,5 @@ Week,Player,Elo,Matches,Wins,Losses,Draws,DeltaElo
 26-11-20,Winston Wong,1361.77,50,17,31,2,0.0
 26-11-27,Winston Wong,1361.77,50,17,31,2,0.0
 26-12-04,Winston Wong,1361.77,50,17,31,2,0.0
+26-12-11,Winston Wong,1361.77,50,17,31,2,0.0
+26-12-18,Winston Wong,1361.77,50,17,31,2,0.0

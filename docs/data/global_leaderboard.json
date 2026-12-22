@@ -1,19 +1,11 @@
 [
   {
-    "player": "Milo Brown",
-    "elo": 1728.56,
-    "matches": 90,
-    "wins": 57,
-    "losses": 22,
-    "draws": 11
-  },
-  {
-    "player": "Logan Hesch",
-    "elo": 1682.94,
-    "matches": 98,
-    "wins": 57,
-    "losses": 34,
-    "draws": 7
+    "player": "Ran Guo",
+    "elo": 1669.81,
+    "matches": 44,
+    "wins": 27,
+    "losses": 14,
+    "draws": 3
   },
   {
     "player": "Autumn Rossa",
@@ -32,36 +24,28 @@
     "draws": 2
   },
   {
-    "player": "Kenton Najdzien",
-    "elo": 1656.6,
-    "matches": 83,
-    "wins": 52,
-    "losses": 26,
-    "draws": 5
-  },
-  {
     "player": "Anthony Wilkinson",
-    "elo": 1637.22,
-    "matches": 163,
-    "wins": 93,
-    "losses": 57,
+    "elo": 1639.94,
+    "matches": 173,
+    "wins": 99,
+    "losses": 61,
     "draws": 13
   },
   {
-    "player": "Nathan Choi",
-    "elo": 1635.3,
-    "matches": 136,
-    "wins": 84,
-    "losses": 46,
-    "draws": 6
+    "player": "Milo Brown",
+    "elo": 1633.47,
+    "matches": 99,
+    "wins": 60,
+    "losses": 28,
+    "draws": 11
   },
   {
-    "player": "Ran Guo",
-    "elo": 1622.2,
-    "matches": 39,
-    "wins": 24,
-    "losses": 14,
-    "draws": 1
+    "player": "Logan Hesch",
+    "elo": 1623.11,
+    "matches": 106,
+    "wins": 60,
+    "losses": 39,
+    "draws": 7
   },
   {
     "player": "Kevin Thanakit",
@@ -72,11 +56,27 @@
     "draws": 0
   },
   {
-    "player": "Becca Blackwood",
-    "elo": 1621.15,
-    "matches": 89,
-    "wins": 49,
-    "losses": 33,
-    "draws": 7
+    "player": "Amy Altman",
+    "elo": 1620.7,
+    "matches": 110,
+    "wins": 64,
+    "losses": 36,
+    "draws": 10
+  },
+  {
+    "player": "Timofey Tylik",
+    "elo": 1607.56,
+    "matches": 29,
+    "wins": 16,
+    "losses": 9,
+    "draws": 4
+  },
+  {
+    "player": "Isharah Considine",
+    "elo": 1604.77,
+    "matches": 49,
+    "wins": 25,
+    "losses": 20,
+    "draws": 4
   }
 ]

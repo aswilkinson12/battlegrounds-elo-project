@@ -2230,8 +2230,107 @@ Week,WeekIndex,Round,PlayerA,PlayerB,ScoreA,Status,IsID,IsBye
 26-12-04,38.0,4,Dylan Roberts,Mike Adams,0.0,OK,False,
 26-12-04,38.0,4,Josh Kibbe,Tom Kotcher,0.0,OK,False,
 26-12-04,38.0,4,Logan Hesch,Nathan Choi,0.0,OK,False,
+26-12-11,39.0,1,Amy Altman,Stan Kornacki,1.0,OK,False,
+26-12-11,39.0,1,Anthony Wilkinson,Ken Cox,1.0,OK,False,
+26-12-11,39.0,1,Bradley Skubic,Mike Adams,1.0,OK,False,
+26-12-11,39.0,1,Brian Kennes,Nathan Cormier,0.0,OK,False,
+26-12-11,39.0,1,Devon O’Donnell,Jonah T,0.0,OK,False,
+26-12-11,39.0,1,Dylan Shanes,Logan Hesch,0.0,OK,False,
+26-12-11,39.0,1,Eve Spainhower,Nathan Choi,1.0,OK,False,
+26-12-11,39.0,1,Jack Henry,Milo Brown,0.0,OK,False,
+26-12-11,39.0,1,Kenton Najdzien,phillip iwanow,0.0,OK,False,
+26-12-11,39.0,1,Sean Marks,Tom Kessler,0.0,OK,False,
+26-12-11,39.0,2,Amy Altman,Milo Brown,1.0,OK,False,
+26-12-11,39.0,2,Anthony Wilkinson,Eve Spainhower,1.0,OK,False,
+26-12-11,39.0,2,Bradley Skubic,Nathan Cormier,0.0,OK,False,
+26-12-11,39.0,2,Devon O’Donnell,Nathan Choi,1.0,OK,False,
+26-12-11,39.0,2,Dylan Shanes,Kenton Najdzien,1.0,OK,False,
+26-12-11,39.0,2,Jack Henry,Mike Adams,0.0,OK,False,
+26-12-11,39.0,2,Jonah T,phillip iwanow,1.0,OK,False,
+26-12-11,39.0,2,Ken Cox,Sean Marks,0.0,OK,False,
+26-12-11,39.0,2,Logan Hesch,[REDACTED] [REDACTED],0.0,OK,False,
+26-12-11,39.0,2,Stan Kornacki,Tom Kessler,0.0,OK,False,
+26-12-11,39.0,3,Amy Altman,Anthony Wilkinson,1.0,OK,False,
+26-12-11,39.0,3,Bradley Skubic,Sean Marks,0.0,OK,False,
+26-12-11,39.0,3,Brian Kennes,Logan Hesch,1.0,OK,False,
+26-12-11,39.0,3,Devon O’Donnell,Mike Adams,0.0,OK,False,
+26-12-11,39.0,3,Dylan Shanes,Milo Brown,0.0,OK,False,
+26-12-11,39.0,3,Eve Spainhower,phillip iwanow,0.0,OK,False,
+26-12-11,39.0,3,Jack Henry,Nathan Choi,0.0,OK,False,
+26-12-11,39.0,3,Jonah T,Nathan Cormier,1.0,OK,False,
+26-12-11,39.0,3,Kenton Najdzien,Stan Kornacki,0.0,OK,False,
+26-12-11,39.0,3,Tom Kessler,[REDACTED] [REDACTED],1.0,OK,False,
+26-12-11,39.0,4,Amy Altman,Tom Kessler,1.0,OK,False,
+26-12-11,39.0,4,Anthony Wilkinson,phillip iwanow,0.0,OK,False,
+26-12-11,39.0,4,Bradley Skubic,Eve Spainhower,1.0,OK,False,
+26-12-11,39.0,4,Brian Kennes,Jonah T,1.0,OK,False,
+26-12-11,39.0,4,Devon O’Donnell,Nathan Cormier,0.0,OK,False,
+26-12-11,39.0,4,Dylan Shanes,Nathan Choi,0.0,OK,False,
+26-12-11,39.0,4,Logan Hesch,Stan Kornacki,1.0,OK,False,
+26-12-11,39.0,4,Mike Adams,Milo Brown,1.0,OK,False,
+26-12-11,39.0,4,Sean Marks,[REDACTED] [REDACTED],0.0,OK,False,
+26-12-11,39.0,5,Amy Altman,Brian Kennes,0.5,ID,True,
+26-12-11,39.0,5,Anthony Wilkinson,Milo Brown,1.0,OK,False,
+26-12-11,39.0,5,Bradley Skubic,Nathan Choi,0.0,OK,False,
+26-12-11,39.0,5,Devon O’Donnell,Stan Kornacki,0.0,OK,False,
+26-12-11,39.0,5,Dylan Shanes,Jack Henry,0.0,OK,False,
+26-12-11,39.0,5,Jonah T,Tom Kessler,0.0,OK,False,
+26-12-11,39.0,5,Logan Hesch,Sean Marks,0.0,OK,False,
+26-12-11,39.0,5,Mike Adams,phillip iwanow,0.5,ID,True,
+26-12-11,39.0,5,Nathan Cormier,[REDACTED] [REDACTED],0.0,OK,False,
+26-12-18,40.0,1,Amy Altman,Anthony Wilkinson,0.0,OK,False,
+26-12-18,40.0,1,Becca Blackwood,Ran Guo,0.0,OK,False,
+26-12-18,40.0,1,Brian Kennes,Veronica Kirtley,1.0,OK,False,
+26-12-18,40.0,1,Devon O’Donnell,phillip iwanow,0.0,OK,False,
+26-12-18,40.0,1,Dylan Shanes,Josh Kibbe,1.0,OK,False,
+26-12-18,40.0,1,Evan Hamlin,Timofey Tylik,0.0,OK,False,
+26-12-18,40.0,1,Isharah Considine,Jack Henry,1.0,OK,False,
+26-12-18,40.0,1,Jon Rusczyk,Mike Laing,0.0,OK,False,
+26-12-18,40.0,1,Jonah T,Tom Kessler,1.0,OK,False,
+26-12-18,40.0,1,Logan Hesch,Nathan Choi,0.0,OK,False,
+26-12-18,40.0,1,Matt Suyer,Milo Brown,1.0,OK,False,
+26-12-18,40.0,2,Amy Altman,Milo Brown,0.0,OK,False,
+26-12-18,40.0,2,Anthony Wilkinson,Isharah Considine,0.0,OK,False,
+26-12-18,40.0,2,Becca Blackwood,Devon O’Donnell,1.0,OK,False,
+26-12-18,40.0,2,Bradley Skubic,phillip iwanow,0.0,OK,False,
+26-12-18,40.0,2,Brian Kennes,Timofey Tylik,0.0,OK,False,
+26-12-18,40.0,2,Dylan Shanes,Jonah T,0.0,OK,False,
+26-12-18,40.0,2,Evan Hamlin,Jack Henry,1.0,OK,False,
+26-12-18,40.0,2,Jon Rusczyk,Tom Kessler,0.0,OK,False,
+26-12-18,40.0,2,Josh Kibbe,Veronica Kirtley,0.0,OK,False,
+26-12-18,40.0,2,Matt Suyer,Ran Guo,0.0,OK,False,
+26-12-18,40.0,2,Mike Laing,Nathan Choi,1.0,OK,False,
+26-12-18,40.0,3,Amy Altman,Devon O’Donnell,0.0,OK,False,
+26-12-18,40.0,3,Anthony Wilkinson,Veronica Kirtley,0.0,OK,False,
+26-12-18,40.0,3,Becca Blackwood,Dylan Shanes,0.0,OK,False,
+26-12-18,40.0,3,Bradley Skubic,Nathan Choi,1.0,OK,False,
+26-12-18,40.0,3,Brian Kennes,Matt Suyer,1.0,OK,False,
+26-12-18,40.0,3,Evan Hamlin,Milo Brown,1.0,OK,False,
+26-12-18,40.0,3,Isharah Considine,Jonah T,1.0,OK,False,
+26-12-18,40.0,3,Jack Henry,Josh Kibbe,1.0,OK,False,
+26-12-18,40.0,3,Logan Hesch,Tom Kessler,1.0,OK,False,
+26-12-18,40.0,3,Mike Laing,Ran Guo,0.0,OK,False,
+26-12-18,40.0,3,Timofey Tylik,phillip iwanow,1.0,OK,False,
+26-12-18,40.0,4,Anthony Wilkinson,Josh Kibbe,1.0,OK,False,
+26-12-18,40.0,4,Bradley Skubic,Dylan Shanes,0.0,OK,False,
+26-12-18,40.0,4,Brian Kennes,Logan Hesch,1.0,OK,False,
+26-12-18,40.0,4,Devon O’Donnell,Jack Henry,1.0,OK,False,
+26-12-18,40.0,4,Evan Hamlin,Jonah T,0.0,OK,False,
+26-12-18,40.0,4,Isharah Considine,Ran Guo,0.5,ID,True,
+26-12-18,40.0,4,Matt Suyer,Nathan Choi,1.0,OK,False,
+26-12-18,40.0,4,Mike Laing,phillip iwanow,1.0,OK,False,
+26-12-18,40.0,4,Milo Brown,Tom Kessler,0.0,OK,False,
+26-12-18,40.0,4,Timofey Tylik,Veronica Kirtley,0.0,OK,False,
+26-12-18,40.0,5,Anthony Wilkinson,Evan Hamlin,1.0,OK,False,
+26-12-18,40.0,5,Bradley Skubic,Devon O’Donnell,1.0,OK,False,
+26-12-18,40.0,5,Brian Kennes,Isharah Considine,1.0,OK,False,
+26-12-18,40.0,5,Dylan Shanes,Veronica Kirtley,0.5,ID,True,
+26-12-18,40.0,5,Jonah T,Ran Guo,0.5,ID,True,
+26-12-18,40.0,5,Matt Suyer,phillip iwanow,1.0,OK,False,
+26-12-18,40.0,5,Mike Laing,Timofey Tylik,0.5,ID,True,
 26-05-15,,1,Amber Cronin,***Bye***,,BYE,False,True
 26-08-28,,1,Andrew Gallien,***Bye***,,BYE,False,True
+26-12-18,,1,Bradley Skubic,***Bye***,,BYE,False,True
 26-04-03,,1,Daniel Hernandez,***Bye***,,BYE,False,True
 26-07-03,,1,David Van Hise,***Bye***,,BYE,False,True
 26-10-02,,1,Devon O’Donnell,***Bye***,,BYE,False,True
@@ -2254,10 +2353,12 @@ Week,WeekIndex,Round,PlayerA,PlayerB,ScoreA,Status,IsID,IsBye
 26-07-24,,1,Tom Kessler,***Bye***,,BYE,False,True
 26-08-14,,1,Will Bellows,***Bye***,,BYE,False,True
 26-02-20,,1,[REDACTED] [REDACTED],***Bye***,,BYE,False,True
+26-12-11,,1,[REDACTED] [REDACTED],***Bye***,,BYE,False,True
 25-12-6_brainstormin_charity_tournament,,2,Amber Cronin,***Bye***,,BYE,False,True
 26-10-02,,2,Amy Altman,***Bye***,,BYE,False,True
 26-08-14,,2,Andrew Gallien,***Bye***,,BYE,False,True
 26-06-14_RCQ,,2,Brian Kennes,***Bye***,,BYE,False,True
+26-12-11,,2,Brian Kennes,***Bye***,,BYE,False,True
 26-07-31,,2,Colin Plumridge,***Bye***,,BYE,False,True
 26-02-20,,2,Dani Masom,***Bye***,,BYE,False,True
 26-06-12,,2,Ian Brungardt,***Bye***,,BYE,False,True
@@ -2268,6 +2369,7 @@ Week,WeekIndex,Round,PlayerA,PlayerB,ScoreA,Status,IsID,IsBye
 26-07-24,,2,Jason Flynn,***Bye***,,BYE,False,True
 26-07-03,,2,Jeremy O'Brien,***Bye***,,BYE,False,True
 26-04-10,,2,Jonathon Torchia,***Bye***,,BYE,False,True
+26-12-18,,2,Logan Hesch,***Bye***,,BYE,False,True
 26-04-03,,2,Mike Laing,***Bye***,,BYE,False,True
 26-11-13,,2,Nathan Choi,***Bye***,,BYE,False,True
 26-06-05,,2,Philip Petronis,***Bye***,,BYE,False,True
@@ -2290,6 +2392,7 @@ Week,WeekIndex,Round,PlayerA,PlayerB,ScoreA,Status,IsID,IsBye
 26-08-28,,3,Jeffrey Silver,***Bye***,,BYE,False,True
 26-05-08,,3,Jonathon Torchia,***Bye***,,BYE,False,True
 26-07-31,,3,Jonathon Torchia,***Bye***,,BYE,False,True
+26-12-11,,3,Ken Cox,***Bye***,,BYE,False,True
 26-07-12_RCQ,,3,Kenny De,***Bye***,,BYE,False,True
 26-07-10,,3,Mike Adams,***Bye***,,BYE,False,True
 26-09-04,,3,Mike Adams,***Bye***,,BYE,False,True
@@ -2307,6 +2410,7 @@ Week,WeekIndex,Round,PlayerA,PlayerB,ScoreA,Status,IsID,IsBye
 26-03-13,,4,Daniel Hernandez,***Bye***,,BYE,False,True
 26-03-27,,4,Hex Dowd,***Bye***,,BYE,False,True
 26-05-29,,4,Ian Brungardt,***Bye***,,BYE,False,True
+26-12-11,,4,Jack Henry,***Bye***,,BYE,False,True
 26-02-20,,4,Jarrod Haase,***Bye***,,BYE,False,True
 26-06-12,,4,Jarrod Haase,***Bye***,,BYE,False,True
 26-08-14,,4,Jeffrey Silver,***Bye***,,BYE,False,True
@@ -2323,11 +2427,13 @@ Week,WeekIndex,Round,PlayerA,PlayerB,ScoreA,Status,IsID,IsBye
 26-10-30,,4,cory wright,***Bye***,,BYE,False,True
 26-04-10,,5,Adam Silvia,***Bye***,,BYE,False,True
 26-10-02,,5,Chris Hirt,***Bye***,,BYE,False,True
+26-12-11,,5,Eve Spainhower,***Bye***,,BYE,False,True
 26-07-03,,5,Gina Millott,***Bye***,,BYE,False,True
 26-08-21,,5,Jack Henry,***Bye***,,BYE,False,True
 26-08-28,,5,Jack Henry,***Bye***,,BYE,False,True
 26-02-27,,5,Jarrod Haase,***Bye***,,BYE,False,True
 26-06-14_RCQ,,5,Jarrod Haase,***Bye***,,BYE,False,True
+26-12-18,,5,Josh Kibbe,***Bye***,,BYE,False,True
 26-09-18,,5,Keith Van ALLEN,***Bye***,,BYE,False,True
 26-05-01,,5,Michael Whalen,***Bye***,,BYE,False,True
 26-04-24,,5,Mike Adams,***Bye***,,BYE,False,True

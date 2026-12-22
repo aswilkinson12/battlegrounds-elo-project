@@ -1,10 +1,10 @@
 {
   "player": "Becca Blackwood",
   "slug": "becca-blackwood",
-  "elo": 1601.44,
-  "matches_count": 89,
-  "wins": 49,
-  "losses": 33,
+  "elo": 1573.27,
+  "matches_count": 92,
+  "wins": 50,
+  "losses": 35,
   "draws": 7,
   "matches": [
     {
@@ -1072,6 +1072,42 @@
       "score": 0.5,
       "elo_before": 1601.4364,
       "elo_after": 1601.4364,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 1,
+      "opponent": "Ran Guo",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1601.4364,
+      "elo_after": 1582.92,
+      "opp_elo": 1610.2821,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 2,
+      "opponent": "Devon O’Donnell",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1582.92,
+      "elo_after": 1597.4696,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-18",
+      "week_index": 40,
+      "round": 3,
+      "opponent": "Dylan Shanes",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1597.4696,
+      "elo_after": 1573.2749,
       "opp_elo": 1500.0,
       "is_bye": false
     }

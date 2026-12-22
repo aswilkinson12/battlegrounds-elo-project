@@ -1,10 +1,10 @@
 {
   "player": "Nathan Cormier",
   "slug": "nathan-cormier",
-  "elo": 1474.55,
-  "matches_count": 118,
-  "wins": 52,
-  "losses": 61,
+  "elo": 1497.23,
+  "matches_count": 123,
+  "wins": 55,
+  "losses": 63,
   "draws": 5,
   "matches": [
     {
@@ -1421,6 +1421,66 @@
       "elo_before": 1450.6278,
       "elo_after": 1474.5483,
       "opp_elo": 1542.7004,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 1,
+      "opponent": "Brian Kennes",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1474.5483,
+      "elo_after": 1494.9377,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 2,
+      "opponent": "Bradley Skubic",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1494.9377,
+      "elo_after": 1518.0459,
+      "opp_elo": 1571.2659,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 3,
+      "opponent": "Jonah T",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1518.0459,
+      "elo_after": 1498.0599,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 4,
+      "opponent": "Devon O’Donnell",
+      "result": "W",
+      "score": 1.0,
+      "elo_before": 1498.0599,
+      "elo_after": 1517.166,
+      "opp_elo": 1500.0,
+      "is_bye": false
+    },
+    {
+      "week": "26-12-11",
+      "week_index": 39,
+      "round": 5,
+      "opponent": "[REDACTED] [REDACTED]",
+      "result": "L",
+      "score": 0.0,
+      "elo_before": 1517.166,
+      "elo_after": 1497.2281,
+      "opp_elo": 1500.0,
       "is_bye": false
     }
   ]
