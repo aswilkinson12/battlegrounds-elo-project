@@ -2319,7 +2319,6 @@ Week,WeekIndex,Round,PlayerA,PlayerB,ScoreA,Status,IsID,IsBye
 26-12-18,40.0,4,Isharah Considine,Ran Guo,0.5,ID,True,
 26-12-18,40.0,4,Matt Suyer,Nathan Choi,1.0,OK,False,
 26-12-18,40.0,4,Mike Laing,phillip iwanow,1.0,OK,False,
-26-12-18,40.0,4,Milo Brown,Tom Kessler,0.0,OK,False,
 26-12-18,40.0,4,Timofey Tylik,Veronica Kirtley,0.0,OK,False,
 26-12-18,40.0,5,Anthony Wilkinson,Evan Hamlin,1.0,OK,False,
 26-12-18,40.0,5,Bradley Skubic,Devon O’Donnell,1.0,OK,False,
@@ -2422,6 +2421,7 @@ Week,WeekIndex,Round,PlayerA,PlayerB,ScoreA,Status,IsID,IsBye
 26-05-22,,4,Shaun OBrien,***Bye***,,BYE,False,True
 26-09-18,,4,Stan Kornacki,***Bye***,,BYE,False,True
 26-04-24,,4,Thomas Kotcher,***Bye***,,BYE,False,True
+26-12-18,,4,Tom Kessler,***Bye***,,BYE,False,True
 26-11-13,,4,Tom Kotcher,***Bye***,,BYE,False,True
 26-11-27,,4,Veronica Kirtley,***Bye***,,BYE,False,True
 26-10-30,,4,cory wright,***Bye***,,BYE,False,True

@@ -1,10 +1,10 @@
 {
   "player": "Milo Brown",
   "slug": "milo-brown",
-  "elo": 1591.42,
-  "matches_count": 99,
+  "elo": 1616.57,
+  "matches_count": 98,
   "wins": 60,
-  "losses": 28,
+  "losses": 27,
   "draws": 11,
   "matches": [
     {
@@ -1180,18 +1180,6 @@
       "score": 0.0,
       "elo_before": 1642.9754,
       "elo_after": 1616.57,
-      "opp_elo": 1500.0,
-      "is_bye": false
-    },
-    {
-      "week": "26-12-18",
-      "week_index": 40,
-      "round": 4,
-      "opponent": "Tom Kessler",
-      "result": "L",
-      "score": 0.0,
-      "elo_before": 1616.57,
-      "elo_after": 1591.4241,
       "opp_elo": 1500.0,
       "is_bye": false
     }
